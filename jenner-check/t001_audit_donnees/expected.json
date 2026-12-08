@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-08T15:52:45.821226Z",
+  "_captured_run_id": "r_ca51a71065dd485c97a87be153801b78",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CANCER_DATA3 has 96 observations and 35 variables.",
+    "NOTE: The data set WORK.CANCER_DATA2 has 96 observations and 35 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

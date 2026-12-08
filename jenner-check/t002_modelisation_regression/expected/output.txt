@@ -1,0 +1,1368 @@
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.CANCER_DATA       Observations          96
+                          Member Type          DATA                   Variables             34
+                          Engine               PARQUET                Indexes               0
+                          Created              12/08/2026 15:52:32    Deleted Observations  0
+                          Last Modified        12/08/2026 15:52:32    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Filename           /tmp/work/r_4b8feee9385643fea5927bf9ebed7c85/work/cfe86ec5-7bed-4d26-86a2-fab97fa6f071/cancer_data.pa
+                   rquet
+Release Created    1.5.137
+Host Created       LINUX
+Inode Number       15534946
+Access Permission  rw-r--r--
+File Size (bytes)  32229
+
+
+                                               Variables in Creation Order
+
+                                       #    Variable                   Type    Len
+
+                                       1    Geography                  Char     40
+                                       2    binnedInc                  Char     20
+                                       3    TARGET_deathRate           Num       8
+                                       4    avgAnnCount                Num       8
+                                       5    avgDeathsPerYear           Num       8
+                                       6    incidenceRate              Num       8
+                                       7    medIncome                  Num       8
+                                       8    popEst2015                 Num       8
+                                       9    povertyPercent             Num       8
+                                      10    studyPerCap                Num       8
+                                      11    MedianAge                  Num       8
+                                      12    MedianAgeMale              Num       8
+                                      13    MedianAgeFemale            Num       8
+                                      14    AvgHouseholdSize           Num       8
+                                      15    PercentMarried             Num       8
+                                      16    PctNoHS18_24               Num       8
+                                      17    PctHS18_24                 Num       8
+                                      18    PctSomeCol18_24            Num       8
+                                      19    PctBachDeg18_24            Num       8
+                                      20    PctHS25_Over               Num       8
+                                      21    PctBachDeg25_Over          Num       8
+                                      22    PctEmployed16_Over         Num       8
+                                      23    PctUnemployed16_Over       Num       8
+                                      24    PctPrivateCoverage         Num       8
+                                      25    PctPrivateCoverageAlone    Num       8
+                                      26    PctEmpPrivCoverage         Num       8
+                                      27    PctPublicCoverage          Num       8
+                                      28    PctPublicCoverageAlone     Num       8
+                                      29    PctWhite                   Num       8
+                                      30    PctBlack                   Num       8
+                                      31    PctAsian                   Num       8
+                                      32    PctOtherRace               Num       8
+                                      33    PctMarriedHouseholds       Num       8
+                                      34    BirthRate                  Num       8
+
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                       Cumulative    Cumulative
+                        binnedInc             Frequency     Percent     Frequency      Percent
+                        -----------------------------------------------------------------------
+                        (54545.6, 61494.5]          15       15.63            15        15.63
+                        (37413.8, 40362.7]          13       13.54            28        29.17
+                        (40362.7, 42724.4]          13       13.54            41        42.71
+                        (42724.4, 45201]            11       11.46            52        54.17
+                        (22640, 34218.1]             8        8.33            60        62.50
+                        (45201, 48021.6]             8        8.33            68        70.83
+                        (48021.6, 51046.4]           8        8.33            76        79.17
+                        (34218.1, 37413.8]           7        7.29            83        86.46
+                        [61494.5, 125635]            7        7.29            90        93.75
+                        (51046.4, 54545.6]           6        6.25            96       100.00
+
+                                                                     Cumulative    Cumulative
+                          Region            Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Georgia                  6        6.25             6         6.25
+                          Ohio                     6        6.25            12        12.50
+                          South Carolina           6        6.25            18        18.75
+                          Texas                    6        6.25            24        25.00
+                          Washington               6        6.25            30        31.25
+                          Alaska                   5        5.21            35        36.46
+                          California               5        5.21            40        41.67
+                          Iowa                     5        5.21            45        46.88
+                          Kansas                   5        5.21            50        52.08
+                          Louisiana                5        5.21            55        57.29
+                          Maine                    5        5.21            60        62.50
+                          Minnesota                5        5.21            65        67.71
+                          Mississippi              5        5.21            70        72.92
+                          New Hampshire            5        5.21            75        78.13
+                          North Dakota             5        5.21            80        83.33
+                          Pennsylvania             5        5.21            85        88.54
+                          Utah                     5        5.21            90        93.75
+                          North Carolin            3        3.13            93        96.88
+                          North Carolina           3        3.13            96       100.00
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     3
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Region                       18
+
+
+                                                                     Cumulative    Cumulative
+                          Region            Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Georgia                  6        6.25             6         6.25
+                          North Carolina           6        6.25            12        12.50
+                          Ohio                     6        6.25            18        18.75
+                          South Carolina           6        6.25            24        25.00
+                          Texas                    6        6.25            30        31.25
+                          Washington               6        6.25            36        37.50
+                          Alaska                   5        5.21            41        42.71
+                          California               5        5.21            46        47.92
+                          Iowa                     5        5.21            51        53.13
+                          Kansas                   5        5.21            56        58.33
+                          Louisiana                5        5.21            61        63.54
+                          Maine                    5        5.21            66        68.75
+                          Minnesota                5        5.21            71        73.96
+                          Mississippi              5        5.21            76        79.17
+                          New Hampshire            5        5.21            81        84.38
+                          North Dakota             5        5.21            86        89.58
+                          Pennsylvania             5        5.21            91        94.79
+                          Utah                     5        5.21            96       100.00
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     4
+
+                                                  The MEANS Procedure
+
+   Variable                  N  N Miss        Minimum  Lower Quartile          Median            Mean  Upper Quartile
+   ------------------------------------------------------------------------------------------------------------------
+   TARGET_deathRate         96       0    148.1000000     173.1000000     192.5000000     189.2343750     202.0500000
+   avgAnnCount              96       0     21.0000000     393.0000000     641.5000000     655.4791667     905.5000000
+   avgDeathsPerYear         96       0     12.0000000     108.0000000     176.5000000     175.5208333     228.5000000
+   incidenceRate            96       0    354.1000000     424.3500000     448.3500000     447.7718750     467.4000000
+   medIncome                96       0  24146.0000000   39938.5000000   51421.5000000   52619.2604167   69101.5000000
+   popEst2015               96       0   1598.0000000   50166.0000000  100338.5000000  106091.4270833  147313.0000000
+   povertyPercent           96       0     12.1000000      23.0000000      31.6500000      30.9187500      38.3500000
+   studyPerCap              96       0      0.0000000       0.0000000       0.0000000      52.5500000      74.8000000
+   MedianAge                96       0     28.6000000      38.9000000      41.7000000      45.5343750      45.0500000
+   MedianAgeMale            96       0      8.5000000      36.6000000      39.6000000      39.3677083      43.0000000
+   MedianAgeFemale          96       0     12.5000000      40.6000000      43.6000000      43.3677083      47.0000000
+   AvgHouseholdSize         96       0      1.9000000       2.3950000       2.5250000       2.5307292       2.6500000
+   PercentMarried           96       0     37.0000000      47.5000000      51.4500000      51.2468750      55.7000000
+   PctNoHS18_24             96       0      1.0000000      14.3000000      18.1500000      17.9875000      22.9000000
+   PctHS18_24               96       0     13.0000000      29.5000000      34.9000000      35.1833333      41.5500000
+   PctSomeCol18_24          32      64     23.9000000      30.2500000      40.4000000      39.7562500      49.1500000
+   PctBachDeg18_24          96       0      0.2000000       3.7000000       6.5000000       6.1750000       8.1500000
+   PctHS25_Over             96       0     17.6000000      30.4000000      34.7000000      34.1979167      37.4000000
+   PctBachDeg25_Over        96       0      6.6000000      15.4500000      20.8500000      20.8156250      26.2000000
+   PctEmployed16_Over       92       4     25.0000000      37.8000000      44.0000000      44.5760870      52.4000000
+   PctUnemployed16_Over     96       0      5.4000000       9.1500000      12.4000000      12.4489583      15.4500000
+   PctPrivateCoverage       96       0     49.3000000      61.3500000      70.2000000      70.4416667      79.8500000
+   PctPrivateCoverageAlone  73      23     43.7000000      56.7000000      65.8000000      65.6534247      74.1000000
+   PctEmpPrivCoverage       96       0     29.9000000      46.2500000      54.9500000      55.4364583      64.4000000
+   PctPublicCoverage        96       0     21.6000000      32.5500000      36.0500000      35.7229167      39.2500000
+   PctPublicCoverageAlone   96       0      5.6000000      11.7500000      14.8000000      14.9020833      17.1500000
+   PctWhite                 96       0     61.4000000      77.1500000      82.8500000      82.8697917      88.1500000
+   PctBlack                 96       0      0.4000000       4.5000000       9.1000000       8.9500000      12.3000000
+   PctAsian                 96       0      0.0000000       0.5500000       1.5000000       1.5625000       2.4500000
+   PctOtherRace             96       0      0.0000000       1.1500000       2.0000000       2.0802083       2.9000000
+   PctMarriedHouseholds     96       0     39.7000000      46.6000000      50.4500000      50.3500000      53.8000000
+   BirthRate                96       0      1.8500000       4.5300000       5.5650000       5.5815625       6.5600000
+   ------------------------------------------------------------------------------------------------------------------
+
+                                        Variable                        Maximum
+                                        ---------------------------------------
+                                        TARGET_deathRate            226.1000000
+                                        avgAnnCount                1608.0000000
+                                        avgDeathsPerYear            430.0000000
+                                        incidenceRate               539.4000000
+                                        medIncome                 79710.0000000
+                                        popEst2015               342993.0000000
+                                        povertyPercent               46.7000000
+                                        studyPerCap                 295.2000000
+                                        MedianAge                   410.5000000
+                                        MedianAgeMale                54.0000000
+                                        MedianAgeFemale              58.0000000
+                                        AvgHouseholdSize              3.1200000
+                                        PercentMarried               66.3000000
+                                        PctNoHS18_24                 31.3000000
+                                        PctHS18_24                   53.4000000
+                                        PctSomeCol18_24              56.2000000
+                                        PctBachDeg18_24              13.5000000
+                                        PctHS25_Over                 48.7000000
+                                        PctBachDeg25_Over            38.1000000
+                                        PctEmployed16_Over           60.8000000
+                                        PctUnemployed16_Over         22.6000000
+                                        PctPrivateCoverage           90.0000000
+                                        PctPrivateCoverageAlone      85.6000000
+                                        PctEmpPrivCoverage           77.7000000
+                                        PctPublicCoverage            48.2000000
+                                        PctPublicCoverageAlone       27.1000000
+                                        PctWhite                     95.0000000
+                                        PctBlack                     32.5000000
+                                        PctAsian                      3.7000000
+                                        PctOtherRace                  7.3000000
+                                        PctMarriedHouseholds         63.2000000
+                                        BirthRate                     8.8300000
+                                        ---------------------------------------
+
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     5
+
+                                                   The CORR Procedure
+
+                                 2  Variables:  PctEmployed16_Over PctUnemployed16_Over
+
+
+                                                   Simple Statistics
+
+               Variable                     N        Mean     Std Dev         Sum     Minimum     Maximum
+
+               PctEmployed16_Over          92    44.57609     8.88620        4101    25.00000    60.80000
+               PctUnemployed16_Over        92    12.47283     4.12729        1148     5.40000    22.60000
+
+
+                                        Pearson Correlation Coefficients, N = 92
+                                              Prob > |r| under H0: Rho=0
+
+                                                   PctEmployed16_Over  PctUnemployed16_Over
+
+                             PctEmployed16_Over               1.00000              -0.95276
+                                                                                     <.0001
+
+                             PctUnemployed16_Over            -0.95276               1.00000
+                                                               <.0001
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     6
+
+                                                   The CORR Procedure
+
+ 5  Variables:  PctPrivateCoverage PctPrivateCoverageAlone PctEmpPrivCoverage PctPublicCoverage PctPublicCoverageAlone
+
+
+                                                   Simple Statistics
+
+             Variable                        N        Mean     Std Dev         Sum     Minimum     Maximum
+
+             PctPrivateCoverage             73    70.79726    11.28495        5168    49.30000    89.90000
+             PctPrivateCoverageAlone        73    65.65342    11.27819        4793    43.70000    85.60000
+             PctEmpPrivCoverage             73    55.82466    11.53089        4075    29.90000    77.70000
+             PctPublicCoverage              73    35.39589     5.81054        2584    21.60000    47.00000
+             PctPublicCoverageAlone         73    14.33288     4.14689        1046     5.60000    25.50000
+
+
+                                       Pearson Correlation Coefficients, N = 73
+                                              Prob > |r| under H0: Rho=0
+
+                               PctPrivateCoverage  PctPrivateCoverageAlone  PctEmpPrivCoverage  PctPublicCoverage
+
+      PctPrivateCoverage                  1.00000                  0.99557             0.98646            0.00698
+                                                                    <.0001              <.0001             0.9533
+
+      PctPrivateCoverageAlone             0.99557                  1.00000             0.98120            0.02820
+                                           <.0001                                       <.0001             0.8128
+
+      PctEmpPrivCoverage                  0.98646                  0.98120             1.00000            0.01399
+                                           <.0001                   <.0001                                 0.9065
+
+      PctPublicCoverage                   0.00698                  0.02820             0.01399            1.00000
+                                           0.9533                   0.8128              0.9065
+
+      PctPublicCoverageAlone             -0.07693                 -0.07208            -0.08320            0.08245
+                                           0.5177                   0.5445              0.4840             0.4880
+
+
+                                                             PctPublicCoverageAlone
+
+                                    PctPrivateCoverage                     -0.07693
+                                                                             0.5177
+
+                                    PctPrivateCoverageAlone                -0.07208
+                                                                             0.5445
+
+                                    PctEmpPrivCoverage                     -0.08320
+                                                                             0.4840
+
+                                    PctPublicCoverage                       0.08245
+                                                                             0.4880
+
+                                    PctPublicCoverageAlone                  1.00000
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     7
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                          Region            Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Alaska                   3        4.84             3         4.84
+                          California               3        4.84             6         9.68
+                          Georgia                  4        6.45            10        16.13
+                          Iowa                     3        4.84            13        20.97
+                          Kansas                   5        8.06            18        29.03
+                          Louisiana                3        4.84            21        33.87
+                          Maine                    1        1.61            22        35.48
+                          Minnesota                3        4.84            25        40.32
+                          Mississippi              4        6.45            29        46.77
+                          New Hampshire            2        3.23            31        50.00
+                          North Carolina           4        6.45            35        56.45
+                          North Dakota             4        6.45            39        62.90
+                          Ohio                     5        8.06            44        70.97
+                          Pennsylvania             1        1.61            45        72.58
+                          South Carolina           5        8.06            50        80.65
+                          Texas                    5        8.06            55        88.71
+                          Utah                     3        4.84            58        93.55
+                          Washington               4        6.45            62       100.00
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     8
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                          Region            Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Alaska                   5        5.21             5         5.21
+                          California               5        5.21            10        10.42
+                          Georgia                  6        6.25            16        16.67
+                          Iowa                     5        5.21            21        21.88
+                          Kansas                   5        5.21            26        27.08
+                          Louisiana                5        5.21            31        32.29
+                          Maine                    5        5.21            36        37.50
+                          Minnesota                5        5.21            41        42.71
+                          Mississippi              5        5.21            46        47.92
+                          New Hampshire            5        5.21            51        53.13
+                          North Carolina           6        6.25            57        59.38
+                          North Dakota             5        5.21            62        64.58
+                          Ohio                     6        6.25            68        70.83
+                          Pennsylvania             5        5.21            73        76.04
+                          South Carolina           6        6.25            79        82.29
+                          Texas                    6        6.25            85        88.54
+                          Utah                     5        5.21            90        93.75
+                          Washington               6        6.25            96       100.00
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     9
+
+                                               The SURVEYSELECT Procedure
+
+                                        Selection Method  Simple Random Sampling
+
+                                          Input Data Set         CANCER_DATA5
+                                          Random Number Seed     2022        
+                                          Sampling Rate          0.7         
+                                          Selection Probability  0.708333    
+                                          Sampling Weight        1.411765    
+                                          Output Data Set        CANCER_DATA6
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026    10
+
+                                                  The MEANS Procedure
+
+                                         Analysis Variable : TARGET_deathRate
+
+                  N
+    Selected    Obs         Minimum    Lower Quartile          Median            Mean    Upper Quartile         Maximum
+-----------------------------------------------------------------------------------------------------------------------
+           0     28     160.1000000       174.1000000     191.2000000     191.7178571       209.6500000     226.1000000
+
+           1     68     148.1000000       172.2000000     193.1000000     188.2117647       201.1500000     217.6000000
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026    11
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                                                 
+
+Class        Levels  Values                                                                                             
+---------  --------  ---------------------------------------------------------------------------------------------------
+binnedInc        10  (22640, 34218.1] (34218.1, 37413.8] (37413.8, 40362.7] (40362.7, 42724.4] (42724.4, 45201] (45201, 
+                     48021.6] (48021.6, 51046.4] (51046.4, 54545.6] (54545.6, 61494.5] [61494.5, 125635]                
+
+                                         Number of Observations Read        68
+                                         Number of Observations Used        68
+
+                                          Dependent Variable: TARGET_deathRate
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    binnedInc                9      19808.3954       2200.9328      31.95     <.0001
+                    Error                   58       3995.5152         68.8882
+                    Corrected Total         67      23803.9106
+
+                                   R-Square: 0.8321  Root MSE: 8.2999  Mean: 188.2118
+
+
+                                  Level of                  ----TARGET_deathRate-----
+                                  binnedInc               N         Mean      Std Dev
+
+                                  (22640, 34218.1]        4     207.9250       8.9861
+                                  (34218.1, 37413.8]      4     204.4750       4.8952
+                                  (37413.8, 40362.7]     11     207.2364       9.0141
+                                  (40362.7, 42724.4]      9     199.6222       5.9281
+                                  (42724.4, 45201]        9     193.5333      11.0347
+                                  (45201, 48021.6]        5     183.1600       9.3109
+                                  (48021.6, 51046.4]      6     187.4667       6.9896
+                                  (51046.4, 54545.6]      4     171.1000       3.9623
+                                  (54545.6, 61494.5]     11     165.2727       6.8954
+                                  [61494.5, 125635]       5     157.5600      11.1800
+
+
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026    12
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                                                 
+
+Class       Levels  Values                                                                                              
+--------  --------  ----------------------------------------------------------------------------------------------------
+Region          18  Alaska California Georgia Iowa Kansas Louisiana Maine Minnesota Mississippi New Hampshire North     
+                    Carolina North Dakota Ohio Pennsylvania South Carolina Texas Utah Washington                        
+
+                                         Number of Observations Read        68
+                                         Number of Observations Used        68
+
+                                          Dependent Variable: TARGET_deathRate
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Region                  17      10392.4039        611.3179       2.28     0.0124
+                    Error                   50      13411.5067        268.2301
+                    Corrected Total         67      23803.9106
+
+                                  R-Square: 0.4366  Root MSE: 16.3777  Mean: 188.2118
+
+
+                                   Level of                ----TARGET_deathRate-----
+                                   Region                N         Mean      Std Dev
+
+                                   Alaska                5     191.4800      13.0483
+                                   California            4     189.4750      26.5443
+                                   Georgia               4     182.5250      23.3694
+                                   Iowa                  4     191.7000      13.1699
+                                   Kansas                4     187.8750      13.0977
+                                   Louisiana             5     204.8400       6.2528
+                                   Maine                 2     215.1500       1.3435
+                                   Minnesota             3     177.2333      25.4323
+                                   Mississippi           4     187.8250      21.5661
+                                   New Hampshire         4     197.1000      22.9706
+                                   North Carolina        2     200.5500      23.8295
+                                   North Dakota          4     200.9000      10.4795
+                                   Ohio                  3     173.9000       5.6027
+                                   Pennsylvania          5     173.2200      16.0659
+                                   South Carolina        5     194.5400      14.3495
+                                   Texas                 4     159.3000       6.7995
+                                   Utah                  2     174.0000       5.6569
+                                   Washington            4     189.6000      13.2464
+
+
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026    13
+
+                                                   The CORR Procedure
+
+   28  Variables:  TARGET_deathRate avgAnnCount avgDeathsPerYear incidenceRate medIncome popEst2015 povertyPercent
+                   studyPerCap MedianAge MedianAgeMale MedianAgeFemale AvgHouseholdSize PercentMarried PctNoHS18_24
+                   PctHS18_24 PctBachDeg18_24 PctHS25_Over PctBachDeg25_Over PctUnemployed16_Over PctPrivateCoverage
+                   PctEmpPrivCoverage PctPublicCoverage PctWhite PctBlack PctAsian PctOtherRace PctMarriedHouseholds
+                   BirthRate
+
+
+                                                   Simple Statistics
+
+            Variable                     N          Mean      Std Dev         Sum      Minimum       Maximum
+
+            TARGET_deathRate            96     189.23438     18.90352       18167    148.10000     226.10000
+            avgAnnCount                 96     655.47917    348.97335       62926     21.00000    1608.00000
+            avgDeathsPerYear            96     175.52083     87.53116       16850     12.00000     430.00000
+            incidenceRate               96     447.77188     34.55473       42986    354.10000     539.40000
+            medIncome                   96   52619.26042  15936.15807     5051449  24146.00000   79710.00000
+            popEst2015                  96  106091.42708  68776.95779    10184777   1598.00000  342993.00000
+            povertyPercent              96      30.91875      9.19939        2968     12.10000      46.70000
+            studyPerCap                 96      52.55000     91.27558        5045      0.00000     295.20000
+            MedianAge                   96      41.68594      5.01330        4002     28.60000      56.00000
+            MedianAgeMale               96      39.36771      5.93836        3779      8.50000      54.00000
+            MedianAgeFemale             96      43.36771      5.93836        4163     12.50000      58.00000
+            AvgHouseholdSize            96       2.53073      0.20026   242.95000      1.90000       3.12000
+            PercentMarried              96      51.24688      6.00952        4920     37.00000      66.30000
+            PctNoHS18_24                96      17.98750      5.79890        1727      1.00000      31.30000
+            PctHS18_24                  96      35.18333      8.45921        3378     13.00000      53.40000
+            PctBachDeg18_24             96       6.17500      3.04589   592.80000      0.20000      13.50000
+            PctHS25_Over                96      34.19792      5.90477        3283     17.60000      48.70000
+            PctBachDeg25_Over           96      20.81563      6.75581        1998      6.60000      38.10000
+            PctUnemployed16_Over        96      12.44896      4.06124        1195      5.40000      22.60000
+            PctPrivateCoverage          96      70.44167     11.19814        6762     49.30000      90.00000
+            PctEmpPrivCoverage          96      55.43646     11.38473        5322     29.90000      77.70000
+            PctPublicCoverage           96      35.72292      5.58668        3429     21.60000      48.20000
+            PctWhite                    96      82.86979      6.10781        7956     61.40000      95.00000
+            PctBlack                    96       8.95000      5.71414   859.20000      0.40000      32.50000
+            PctAsian                    96       1.56250      1.07559   150.00000      0.00000       3.70000
+            PctOtherRace                96       2.08021      1.26505   199.70000      0.00000       7.30000
+            PctMarriedHouseholds        96      50.35000      5.04066        4834     39.70000      63.20000
+            BirthRate                   96       5.58156      1.44637   535.83000      1.85000       8.83000
+
+
+                                       Pearson Correlation Coefficients, N = 96
+                                              Prob > |r| under H0: Rho=0
+
+                         TARGET_deathRate   avgAnnCount  avgDeathsPerYear  incidenceRate     medIncome    popEst2015
+
+   TARGET_deathRate               1.00000       0.03578           0.09828        0.22229      -0.89669       0.09113
+                                                 0.7292            0.3408         0.0295        <.0001        0.3772
+
+   avgAnnCount                    0.03578       1.00000           0.02937       -0.04827       0.00180      -0.09223
+                                   0.7292                          0.7764         0.6405        0.9861        0.3714
+
+   avgDeathsPerYear               0.09828       0.02937           1.00000        0.10942      -0.07230      -0.08120
+                                   0.3408        0.7764                           0.2886        0.4839        0.4316
+
+   incidenceRate                  0.22229      -0.04827           0.10942        1.00000      -0.02057       0.16030
+                                   0.0295        0.6405            0.2886                       0.8423        0.1187
+
+   medIncome                     -0.89669       0.00180          -0.07230       -0.02057       1.00000      -0.08418
+                                   <.0001        0.9861            0.4839         0.8423                      0.4148
+
+   popEst2015                     0.09113      -0.09223          -0.08120        0.16030      -0.08418       1.00000
+                                   0.3772        0.3714            0.4316         0.1187        0.4148
+
+   povertyPercent                 0.91583      -0.02049           0.07427       -0.02163      -0.95615       0.11392
+                                   <.0001        0.8429            0.4720         0.8343        <.0001        0.2691
+
+   studyPerCap                    0.01831      -0.05480          -0.14346       -0.04817      -0.03073       0.07542
+                                   0.8594        0.5959            0.1632         0.6411        0.7663        0.4652
+
+   MedianAge                      0.01369      -0.12404           0.18438       -0.08363      -0.10544      -0.14048
+                                   0.8947        0.2286            0.0721         0.4179        0.3066        0.1722
+
+   MedianAgeMale                 -0.00009      -0.00626           0.15598       -0.04886      -0.06155      -0.06950
+                                   0.9993        0.9518            0.1291         0.6364        0.5514        0.5010
+
+   MedianAgeFemale               -0.00009      -0.00626           0.15598       -0.04886      -0.06155      -0.06950
+                                   0.9993        0.9518            0.1291         0.6364        0.5514        0.5010
+
+   AvgHouseholdSize               0.06825       0.25391           0.05117       -0.08346      -0.05869      -0.20233
+                                   0.5088        0.0126            0.6205         0.4188        0.5700        0.0480
+
+   PercentMarried                -0.04126       0.06012           0.03527        0.19622       0.08869       0.10116
+                                   0.6898        0.5607            0.7330         0.0554        0.3902        0.3267
+
+   PctNoHS18_24                   0.02833       0.03479          -0.10621       -0.09666      -0.09206      -0.14215
+                                   0.7841        0.7365            0.3031         0.3488        0.3724        0.1671
+
+   PctHS18_24                    -0.10758       0.06831           0.06784        0.02669       0.07062      -0.03727
+                                   0.2968        0.5084            0.5113         0.7963        0.4942        0.7185
+
+   PctBachDeg18_24               -0.08641       0.01914          -0.01734        0.02709       0.11132      -0.03584
+                                   0.4025        0.8532            0.8668         0.7933        0.2803        0.7288
+
+   PctHS25_Over                  -0.01976      -0.07831          -0.10400       -0.11044      -0.00836       0.03655
+                                   0.8484        0.4482            0.3133         0.2841        0.9356        0.7237
+
+   PctBachDeg25_Over             -0.78372      -0.02554           0.03038        0.06305       0.88736      -0.02671
+                                   <.0001        0.8049            0.7689         0.5417        <.0001        0.7961
+
+   PctUnemployed16_Over           0.87329      -0.02961           0.02211       -0.01706      -0.89532       0.14889
+                                   <.0001        0.7746            0.8307         0.8690        <.0001        0.1477
+
+   PctPrivateCoverage            -0.85269       0.08392          -0.15870       -0.04045       0.93514      -0.04318
+                                   <.0001        0.4163            0.1225         0.6956        <.0001        0.6761
+
+   PctEmpPrivCoverage            -0.83764       0.07859          -0.17472       -0.05865       0.91429      -0.04297
+                                   <.0001        0.4466            0.0886         0.5703        <.0001        0.6776
+
+   PctPublicCoverage             -0.02360      -0.19886          -0.04079        0.09127       0.01579       0.08665
+                                   0.8195        0.0521            0.6931         0.3765        0.8786        0.4012
+
+   PctWhite                      -0.07063      -0.01179           0.13023        0.19123      -0.00522      -0.01397
+                                   0.4941        0.9092            0.2060         0.0620        0.9597        0.8926
+
+   PctBlack                       0.00922       0.13244          -0.10837       -0.22447       0.08407       0.02453
+                                   0.9290        0.1983            0.2933         0.0279        0.4154        0.8125
+
+   PctAsian                      -0.02729       0.08071           0.00402       -0.07162      -0.03233       0.00478
+                                   0.7918        0.4344            0.9690         0.4880        0.7545        0.9631
+
+   PctOtherRace                   0.03960      -0.02177           0.16668        0.17315       0.01723      -0.01709
+                                   0.7017        0.8333            0.1046         0.0916        0.8676        0.8688
+
+   PctMarriedHouseholds          -0.17738       0.04699          -0.04001       -0.09760       0.16841      -0.01620
+                                   0.0838        0.6494            0.6987         0.3441        0.1010        0.8755
+
+   BirthRate                      0.08807      -0.01312          -0.05264       -0.07320      -0.03852       0.02944
+                                   0.3935        0.8991            0.6105         0.4784        0.7094        0.7759
+
+
+                         povertyPercent   studyPerCap     MedianAge  MedianAgeMale  MedianAgeFemale  AvgHouseholdSize
+
+   TARGET_deathRate             0.91583       0.01831       0.01369       -0.00009         -0.00009           0.06825
+                                 <.0001        0.8594        0.8947         0.9993           0.9993            0.5088
+
+   avgAnnCount                 -0.02049      -0.05480      -0.12404       -0.00626         -0.00626           0.25391
+                                 0.8429        0.5959        0.2286         0.9518           0.9518            0.0126
+
+   avgDeathsPerYear             0.07427      -0.14346       0.18438        0.15598          0.15598           0.05117
+                                 0.4720        0.1632        0.0721         0.1291           0.1291            0.6205
+
+   incidenceRate               -0.02163      -0.04817      -0.08363       -0.04886         -0.04886          -0.08346
+                                 0.8343        0.6411        0.4179         0.6364           0.6364            0.4188
+
+   medIncome                   -0.95615      -0.03073      -0.10544       -0.06155         -0.06155          -0.05869
+                                 <.0001        0.7663        0.3066         0.5514           0.5514            0.5700
+
+   popEst2015                   0.11392       0.07542      -0.14048       -0.06950         -0.06950          -0.20233
+                                 0.2691        0.4652        0.1722         0.5010           0.5010            0.0480
+
+   povertyPercent               1.00000       0.04822       0.07204        0.04798          0.04798           0.08612
+                                               0.6408        0.4855         0.6425           0.6425            0.4041
+
+   studyPerCap                  0.04822       1.00000      -0.08918       -0.04411         -0.04411          -0.09091
+                                 0.6408                      0.3875         0.6695           0.6695            0.3784
+
+   MedianAge                    0.07204      -0.08918       1.00000        0.85109          0.85109          -0.03650
+                                 0.4855        0.3875                       <.0001           <.0001            0.7241
+
+   MedianAgeMale                0.04798      -0.04411       0.85109        1.00000          1.00000          -0.01439
+                                 0.6425        0.6695        <.0001                          <.0001            0.8893
+
+   MedianAgeFemale              0.04798      -0.04411       0.85109        1.00000          1.00000          -0.01439
+                                 0.6425        0.6695        <.0001         <.0001                             0.8893
+
+   AvgHouseholdSize             0.08612      -0.09091      -0.03650       -0.01439         -0.01439           1.00000
+                                 0.4041        0.3784        0.7241         0.8893           0.8893
+
+   PercentMarried              -0.07566      -0.00780      -0.18880       -0.16708         -0.16708          -0.08280
+                                 0.4638        0.9399        0.0654         0.1037           0.1037            0.4226
+
+   PctNoHS18_24                 0.05649       0.00298       0.05600        0.00234          0.00234           0.16242
+                                 0.5846        0.9770        0.5878         0.9820           0.9820            0.1139
+
+   PctHS18_24                  -0.16036       0.01552       0.10495        0.08273          0.08273           0.01858
+                                 0.1186        0.8807        0.3088         0.4229           0.4229            0.8574
+
+   PctBachDeg18_24             -0.07659      -0.18140       0.03133        0.03490          0.03490          -0.09093
+                                 0.4583        0.0769        0.7619         0.7357           0.7357            0.3783
+
+   PctHS25_Over                -0.01183       0.19506      -0.06082       -0.13390         -0.13390          -0.03698
+                                 0.9089        0.0568        0.5561         0.1934           0.1934            0.7206
+
+   PctBachDeg25_Over           -0.83464      -0.05648      -0.06866       -0.06986         -0.06986          -0.16619
+                                 <.0001        0.5847        0.5062         0.4988           0.4988            0.1056
+
+   PctUnemployed16_Over         0.94043       0.06521       0.02810       -0.00363         -0.00363           0.06128
+                                 <.0001        0.5279        0.7858         0.9720           0.9720            0.5531
+
+   PctPrivateCoverage          -0.90222      -0.03036      -0.14483       -0.06162         -0.06162          -0.04007
+                                 <.0001        0.7690        0.1592         0.5509           0.5509            0.6983
+
+   PctEmpPrivCoverage          -0.87377      -0.01304      -0.18494       -0.10649         -0.10649          -0.01977
+                                 <.0001        0.8996        0.0713         0.3018           0.3018            0.8484
+
+   PctPublicCoverage            0.01367       0.14616       0.00027        0.01499          0.01499          -0.07456
+                                 0.8949        0.1553        0.9980         0.8848           0.8848            0.4703
+
+   PctWhite                    -0.01828      -0.03925       0.09293        0.01346          0.01346           0.12802
+                                 0.8597        0.7042        0.3678         0.8964           0.8964            0.2139
+
+   PctBlack                    -0.05464       0.04434      -0.10687       -0.05563         -0.05563          -0.12276
+                                 0.5970        0.6679        0.3000         0.5903           0.5903            0.2334
+
+   PctAsian                     0.02760       0.13685      -0.04060       -0.10161         -0.10161           0.13193
+                                 0.7895        0.1837        0.6945         0.3246           0.3246            0.2001
+
+   PctOtherRace                -0.01166      -0.05277      -0.00140        0.01938          0.01938           0.09604
+                                 0.9102        0.6096        0.9892         0.8514           0.8514            0.3520
+
+   PctMarriedHouseholds        -0.18516       0.06784       0.04356        0.02227          0.02227           0.05027
+                                 0.0709        0.5114        0.6735         0.8295           0.8295            0.6267
+
+   BirthRate                    0.10882      -0.06708      -0.16141       -0.17664         -0.17664          -0.04768
+                                 0.2912        0.5161        0.1162         0.0851           0.0851            0.6446
+
+
+                         PercentMarried  PctNoHS18_24    PctHS18_24  PctBachDeg18_24  PctHS25_Over  PctBachDeg25_Over
+
+   TARGET_deathRate            -0.04126       0.02833      -0.10758         -0.08641      -0.01976           -0.78372
+                                 0.6898        0.7841        0.2968           0.4025        0.8484             <.0001
+
+   avgAnnCount                  0.06012       0.03479       0.06831          0.01914      -0.07831           -0.02554
+                                 0.5607        0.7365        0.5084           0.8532        0.4482             0.8049
+
+   avgDeathsPerYear             0.03527      -0.10621       0.06784         -0.01734      -0.10400            0.03038
+                                 0.7330        0.3031        0.5113           0.8668        0.3133             0.7689
+
+   incidenceRate                0.19622      -0.09666       0.02669          0.02709      -0.11044            0.06305
+                                 0.0554        0.3488        0.7963           0.7933        0.2841             0.5417
+
+   medIncome                    0.08869      -0.09206       0.07062          0.11132      -0.00836            0.88736
+                                 0.3902        0.3724        0.4942           0.2803        0.9356             <.0001
+
+   popEst2015                   0.10116      -0.14215      -0.03727         -0.03584       0.03655           -0.02671
+                                 0.3267        0.1671        0.7185           0.7288        0.7237             0.7961
+
+   povertyPercent              -0.07566       0.05649      -0.16036         -0.07659      -0.01183           -0.83464
+                                 0.4638        0.5846        0.1186           0.4583        0.9089             <.0001
+
+   studyPerCap                 -0.00780       0.00298       0.01552         -0.18140       0.19506           -0.05648
+                                 0.9399        0.9770        0.8807           0.0769        0.0568             0.5847
+
+   MedianAge                   -0.18880       0.05600       0.10495          0.03133      -0.06082           -0.06866
+                                 0.0654        0.5878        0.3088           0.7619        0.5561             0.5062
+
+   MedianAgeMale               -0.16708       0.00234       0.08273          0.03490      -0.13390           -0.06986
+                                 0.1037        0.9820        0.4229           0.7357        0.1934             0.4988
+
+   MedianAgeFemale             -0.16708       0.00234       0.08273          0.03490      -0.13390           -0.06986
+                                 0.1037        0.9820        0.4229           0.7357        0.1934             0.4988
+
+   AvgHouseholdSize            -0.08280       0.16242       0.01858         -0.09093      -0.03698           -0.16619
+                                 0.4226        0.1139        0.8574           0.3783        0.7206             0.1056
+
+   PercentMarried               1.00000      -0.09737      -0.10499          0.04814      -0.01408            0.16345
+                                               0.3453        0.3087           0.6414        0.8917             0.1116
+
+   PctNoHS18_24                -0.09737       1.00000      -0.12687          0.07647       0.09715           -0.13789
+                                 0.3453                      0.2180           0.4590        0.3464             0.1803
+
+   PctHS18_24                  -0.10499      -0.12687       1.00000         -0.21969       0.00382            0.00606
+                                 0.3087        0.2180                         0.0315        0.9705             0.9533
+
+   PctBachDeg18_24              0.04814       0.07647      -0.21969          1.00000       0.00717            0.18371
+                                 0.6414        0.4590        0.0315                         0.9448             0.0732
+
+   PctHS25_Over                -0.01408       0.09715       0.00382          0.00717       1.00000            0.05052
+                                 0.8917        0.3464        0.9705           0.9448                           0.6250
+
+   PctBachDeg25_Over            0.16345      -0.13789       0.00606          0.18371       0.05052            1.00000
+                                 0.1116        0.1803        0.9533           0.0732        0.6250
+
+   PctUnemployed16_Over        -0.09945       0.03475      -0.18074         -0.00358      -0.02854           -0.76975
+                                 0.3350        0.7368        0.0780           0.9724        0.7825             <.0001
+
+   PctPrivateCoverage           0.16204      -0.11320       0.06965          0.14661       0.02171            0.84012
+                                 0.1147        0.2721        0.5001           0.1540        0.8337             <.0001
+
+   PctEmpPrivCoverage           0.17924      -0.11153       0.05049          0.15629       0.03876            0.82654
+                                 0.0806        0.2793        0.6251           0.1284        0.7077             <.0001
+
+   PctPublicCoverage           -0.00200       0.11259      -0.06140         -0.02511       0.14858            0.07486
+                                 0.9846        0.2748        0.5523           0.8082        0.1485             0.4685
+
+   PctWhite                     0.09329       0.05028       0.07615         -0.03155       0.04324            0.02694
+                                 0.3660        0.6266        0.4609           0.7602        0.6757             0.7944
+
+   PctBlack                    -0.07063      -0.10665      -0.05353          0.05134      -0.02367            0.05575
+                                 0.4941        0.3010        0.6045           0.6193        0.8189             0.5895
+
+   PctAsian                     0.13943       0.06164       0.03657         -0.03894       0.01573            0.03898
+                                 0.1755        0.5508        0.7235           0.7064        0.8791             0.7061
+
+   PctOtherRace                 0.05724       0.12630      -0.00396         -0.08831       0.13564            0.10744
+                                 0.5796        0.2201        0.9695           0.3922        0.1876             0.2975
+
+   PctMarriedHouseholds         0.14693      -0.13004       0.14238         -0.17407       0.06073            0.10899
+                                 0.1531        0.2067        0.1664           0.0899        0.5567             0.2905
+
+   BirthRate                    0.00881      -0.09524      -0.10768         -0.21649       0.13241           -0.01767
+                                 0.9321        0.3560        0.2964           0.0341        0.1985             0.8643
+
+
+                        PctUnemployed16_Over  PctPrivateCoverage  PctEmpPrivCoverage  PctPublicCoverage      PctWhite
+
+  TARGET_deathRate                   0.87329            -0.85269            -0.83764           -0.02360      -0.07063
+                                      <.0001              <.0001              <.0001             0.8195        0.4941
+
+  avgAnnCount                       -0.02961             0.08392             0.07859           -0.19886      -0.01179
+                                      0.7746              0.4163              0.4466             0.0521        0.9092
+
+  avgDeathsPerYear                   0.02211            -0.15870            -0.17472           -0.04079       0.13023
+                                      0.8307              0.1225              0.0886             0.6931        0.2060
+
+  incidenceRate                     -0.01706            -0.04045            -0.05865            0.09127       0.19123
+                                      0.8690              0.6956              0.5703             0.3765        0.0620
+
+  medIncome                         -0.89532             0.93514             0.91429            0.01579      -0.00522
+                                      <.0001              <.0001              <.0001             0.8786        0.9597
+
+  popEst2015                         0.14889            -0.04318            -0.04297            0.08665      -0.01397
+                                      0.1477              0.6761              0.6776             0.4012        0.8926
+
+  povertyPercent                     0.94043            -0.90222            -0.87377            0.01367      -0.01828
+                                      <.0001              <.0001              <.0001             0.8949        0.8597
+
+  studyPerCap                        0.06521            -0.03036            -0.01304            0.14616      -0.03925
+                                      0.5279              0.7690              0.8996             0.1553        0.7042
+
+  MedianAge                          0.02810            -0.14483            -0.18494            0.00027       0.09293
+                                      0.7858              0.1592              0.0713             0.9980        0.3678
+
+  MedianAgeMale                     -0.00363            -0.06162            -0.10649            0.01499       0.01346
+                                      0.9720              0.5509              0.3018             0.8848        0.8964
+
+  MedianAgeFemale                   -0.00363            -0.06162            -0.10649            0.01499       0.01346
+                                      0.9720              0.5509              0.3018             0.8848        0.8964
+
+  AvgHouseholdSize                   0.06128            -0.04007            -0.01977           -0.07456       0.12802
+                                      0.5531              0.6983              0.8484             0.4703        0.2139
+
+  PercentMarried                    -0.09945             0.16204             0.17924           -0.00200       0.09329
+                                      0.3350              0.1147              0.0806             0.9846        0.3660
+
+  PctNoHS18_24                       0.03475            -0.11320            -0.11153            0.11259       0.05028
+                                      0.7368              0.2721              0.2793             0.2748        0.6266
+
+  PctHS18_24                        -0.18074             0.06965             0.05049           -0.06140       0.07615
+                                      0.0780              0.5001              0.6251             0.5523        0.4609
+
+  PctBachDeg18_24                   -0.00358             0.14661             0.15629           -0.02511      -0.03155
+                                      0.9724              0.1540              0.1284             0.8082        0.7602
+
+  PctHS25_Over                      -0.02854             0.02171             0.03876            0.14858       0.04324
+                                      0.7825              0.8337              0.7077             0.1485        0.6757
+
+  PctBachDeg25_Over                 -0.76975             0.84012             0.82654            0.07486       0.02694
+                                      <.0001              <.0001              <.0001             0.4685        0.7944
+
+  PctUnemployed16_Over               1.00000            -0.86710            -0.83169            0.03887      -0.04412
+                                                          <.0001              <.0001             0.7069        0.6695
+
+  PctPrivateCoverage                -0.86710             1.00000             0.98639            0.01680      -0.00198
+                                      <.0001                                  <.0001             0.8710        0.9847
+
+  PctEmpPrivCoverage                -0.83169             0.98639             1.00000            0.02192       0.00075
+                                      <.0001              <.0001                                 0.8322        0.9942
+
+  PctPublicCoverage                  0.03887             0.01680             0.02192            1.00000       0.06891
+                                      0.7069              0.8710              0.8322                           0.5047
+
+  PctWhite                          -0.04412            -0.00198             0.00075            0.06891       1.00000
+                                      0.6695              0.9847              0.9942             0.5047
+
+  PctBlack                          -0.02966             0.06869             0.05908           -0.13989      -0.88722
+                                      0.7742              0.5061              0.5675             0.1740        <.0001
+
+  PctAsian                           0.03204            -0.04870            -0.00228           -0.05959       0.01652
+                                      0.7566              0.6375              0.9824             0.5641        0.8731
+
+  PctOtherRace                      -0.02524            -0.00546            -0.00237            0.21605       0.13636
+                                      0.8072              0.9579              0.9817             0.0345        0.1853
+
+  PctMarriedHouseholds              -0.18139             0.16553             0.18486            0.16423       0.00185
+                                      0.0769              0.1070              0.0714             0.1098        0.9857
+
+  BirthRate                          0.12461            -0.07946            -0.06418           -0.03626      -0.13883
+                                      0.2264              0.4415              0.5344             0.7258        0.1773
+
+
+                                     PctBlack      PctAsian  PctOtherRace  PctMarriedHouseholds     BirthRate
+
+           TARGET_deathRate           0.00922      -0.02729       0.03960              -0.17738       0.08807
+                                       0.9290        0.7918        0.7017                0.0838        0.3935
+
+           avgAnnCount                0.13244       0.08071      -0.02177               0.04699      -0.01312
+                                       0.1983        0.4344        0.8333                0.6494        0.8991
+
+           avgDeathsPerYear          -0.10837       0.00402       0.16668              -0.04001      -0.05264
+                                       0.2933        0.9690        0.1046                0.6987        0.6105
+
+           incidenceRate             -0.22447      -0.07162       0.17315              -0.09760      -0.07320
+                                       0.0279        0.4880        0.0916                0.3441        0.4784
+
+           medIncome                  0.08407      -0.03233       0.01723               0.16841      -0.03852
+                                       0.4154        0.7545        0.8676                0.1010        0.7094
+
+           popEst2015                 0.02453       0.00478      -0.01709              -0.01620       0.02944
+                                       0.8125        0.9631        0.8688                0.8755        0.7759
+
+           povertyPercent            -0.05464       0.02760      -0.01166              -0.18516       0.10882
+                                       0.5970        0.7895        0.9102                0.0709        0.2912
+
+           studyPerCap                0.04434       0.13685      -0.05277               0.06784      -0.06708
+                                       0.6679        0.1837        0.6096                0.5114        0.5161
+
+           MedianAge                 -0.10687      -0.04060      -0.00140               0.04356      -0.16141
+                                       0.3000        0.6945        0.9892                0.6735        0.1162
+
+           MedianAgeMale             -0.05563      -0.10161       0.01938               0.02227      -0.17664
+                                       0.5903        0.3246        0.8514                0.8295        0.0851
+
+           MedianAgeFemale           -0.05563      -0.10161       0.01938               0.02227      -0.17664
+                                       0.5903        0.3246        0.8514                0.8295        0.0851
+
+           AvgHouseholdSize          -0.12276       0.13193       0.09604               0.05027      -0.04768
+                                       0.2334        0.2001        0.3520                0.6267        0.6446
+
+           PercentMarried            -0.07063       0.13943       0.05724               0.14693       0.00881
+                                       0.4941        0.1755        0.5796                0.1531        0.9321
+
+           PctNoHS18_24              -0.10665       0.06164       0.12630              -0.13004      -0.09524
+                                       0.3010        0.5508        0.2201                0.2067        0.3560
+
+           PctHS18_24                -0.05353       0.03657      -0.00396               0.14238      -0.10768
+                                       0.6045        0.7235        0.9695                0.1664        0.2964
+
+           PctBachDeg18_24            0.05134      -0.03894      -0.08831              -0.17407      -0.21649
+                                       0.6193        0.7064        0.3922                0.0899        0.0341
+
+           PctHS25_Over              -0.02367       0.01573       0.13564               0.06073       0.13241
+                                       0.8189        0.8791        0.1876                0.5567        0.1985
+
+           PctBachDeg25_Over          0.05575       0.03898       0.10744               0.10899      -0.01767
+                                       0.5895        0.7061        0.2975                0.2905        0.8643
+
+           PctUnemployed16_Over      -0.02966       0.03204      -0.02524              -0.18139       0.12461
+                                       0.7742        0.7566        0.8072                0.0769        0.2264
+
+           PctPrivateCoverage         0.06869      -0.04870      -0.00546               0.16553      -0.07946
+                                       0.5061        0.6375        0.9579                0.1070        0.4415
+
+           PctEmpPrivCoverage         0.05908      -0.00228      -0.00237               0.18486      -0.06418
+                                       0.5675        0.9824        0.9817                0.0714        0.5344
+
+           PctPublicCoverage         -0.13989      -0.05959       0.21605               0.16423      -0.03626
+                                       0.1740        0.5641        0.0345                0.1098        0.7258
+
+           PctWhite                  -0.88722       0.01652       0.13636               0.00185      -0.13883
+                                       <.0001        0.8731        0.1853                0.9857        0.1773
+
+           PctBlack                   1.00000      -0.09308      -0.14681               0.04249       0.17116
+                                                     0.3670        0.1535                0.6811        0.0954
+
+           PctAsian                  -0.09308       1.00000       0.05035               0.02340      -0.11933
+                                       0.3670                      0.6261                0.8210        0.2468
+
+           PctOtherRace              -0.14681       0.05035       1.00000               0.13795      -0.01947
+                                       0.1535        0.6261                              0.1801        0.8506
+
+           PctMarriedHouseholds       0.04249       0.02340       0.13795               1.00000       0.04059
+                                       0.6811        0.8210        0.1801                              0.6946
+
+           BirthRate                  0.17116      -0.11933      -0.01947               0.04059       1.00000
+                                       0.0954        0.2468        0.8506                0.6946
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026    14
+
+                                                   The REG Procedure
+
+                                                Descriptive Statistics                                         
+
+        Variable                        Sum          Mean       Uncorrected SS          Variance  Std Deviation
+        --------------------  -------------  ------------  -------------------  ----------------  -------------
+        avgAnnCount             44519.00000     654.69118       36892015.00000      115609.23156      340.01358
+        avgDeathsPerYear        12275.00000     180.51471        2718087.00000        7496.55202       86.58263
+        incidenceRate           30643.20000     450.63529       13893183.52000        1257.85187       35.46621
+        medIncome             3628474.00000   53359.91176   209676801062.00000   239727590.76822    15483.13892
+        popEst2015            7748759.00000  113952.33824  1208933611563.00000  4864841867.03314    69748.41838
+        povertyPercent           2071.60000      30.46471          68478.32000          80.11396        8.95064
+        studyPerCap              4365.70000      64.20147         956704.97000       10095.83000      100.47801
+        MedianAge                2826.90000      41.57206         119439.23000          28.64443        5.35205
+        MedianAgeMale            2690.90000      39.57206         108403.63000          28.64443        5.35205
+        MedianAgeFemale          2962.90000      43.57206         131018.83000          28.64443        5.35205
+        AvgHouseholdSize          170.42000       2.50618            429.54860           0.03651        0.19107
+        PercentMarried           3518.30000      51.73971         184493.97000          36.68900        6.05714
+        PctNoHS18_24             1178.80000      17.33529          22520.92000          31.13545        5.57992
+        PctHS18_24               2424.30000      35.65147          91135.65000          70.23567        8.38067
+        PctBachDeg18_24           410.80000       6.04118           3078.72000           8.91052        2.98505
+        PctHS25_Over             2363.50000      34.75735          84163.95000          30.07383        5.48396
+        PctBachDeg25_Over        1439.10000      21.16324          33429.19000          44.37579        6.66152
+        PctUnemployed16_Over      826.50000      12.15441          10999.77000          14.24103        3.77373
+        PctPrivateCoverage       4832.70000      71.06912         351012.17000         112.78276       10.61992
+        PctEmpPrivCoverage       3812.10000      56.06029         221605.51000         117.88153       10.85733
+        PctPublicCoverage        2459.00000      36.16176          91187.96000          33.82359        5.81581
+        PctWhite                 5586.70000      82.15735         461538.17000          38.05502        6.16888
+        PctBlack                  649.00000       9.54412           8441.82000          33.54758        5.79203
+        PctAsian                  102.50000       1.50735            232.45000           1.16338        1.07860
+        PctOtherRace              140.20000       2.06176            376.60000           1.30658        1.14306
+        PctMarriedHouseholds     3449.90000      50.73382         176646.23000          24.17332        4.91664
+        BirthRate                 391.70000       5.76029           2394.65280           2.06486        1.43696
+        TARGET_deathRate        12798.40000     188.21176        2432613.36000         355.28225       18.84893
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                          Dependent Variable: TARGET_deathRate                                          
+
+                                         Number of Observations Read        68
+                                         Number of Observations Used        68
+
+                                               Stepwise Selection: Step 1
+                         Variable povertyPercent Entered: R-Square = 0.8342 and C(p) = 52.4065
+
+
+                                                 Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares    Square   F Value    Pr > F
+                          ---------------  --------  ----------  --------  --------  --------
+                          Model                   1       19858     19858    332.18    <.0001
+                          Error                  66  3945.60043  59.78182                    
+                          Corrected Total        67       23804                              
+
+                   Variable        Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                   --------------  ------------------  --------------  ----------  --------  --------
+                   Intercept                129.61460         3.34900       89546   1497.88    <.0001
+                   povertyPercent             1.92344         0.10553       19858    332.18    <.0001
+
+                                            Bounds on condition number: 1, 1
+
+
+                                               Stepwise Selection: Step 2
+                          Variable incidenceRate Entered: R-Square = 0.9043 and C(p) = 5.2204
+
+
+                                                 Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares    Square   F Value    Pr > F
+                          ---------------  --------  ----------  --------  --------  --------
+                          Model                   2       21525     10763    307.04    <.0001
+                          Error                  65  2278.43714  35.05288                    
+                          Corrected Total        67       23804                              
+
+                   Variable        Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                   --------------  ------------------  --------------  ----------  --------  --------
+                   Intercept                 65.02110         9.71088  1571.50139     44.83    <.0001
+                   incidenceRate              0.14094         0.02044  1667.16329     47.56    <.0001
+                   povertyPercent             1.95900         0.08098       20516    585.28    <.0001
+
+                                       Bounds on condition number: 1.0041, 4.0163
+
+
+                                               Stepwise Selection: Step 3
+                            Variable PctBlack Entered: R-Square = 0.9207 and C(p) = -4.2950
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   3       21916  7305.26287    247.62    <.0001
+                         Error                  64  1888.12198    29.50191                    
+                         Corrected Total        67       23804                                
+
+                   Variable        Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                   --------------  ------------------  --------------  ----------  --------  --------
+                   Intercept                 54.23331         9.38957   984.21692     33.36    <.0001
+                   incidenceRate              0.15496         0.01914  1933.74057     65.55    <.0001
+                   povertyPercent             1.97223         0.07438       20744    703.14    <.0001
+                   PctBlack                   0.42571         0.11704   390.31516     13.23    0.0006
+
+                                        Bounds on condition number: 1.0466, 9.29
+
+
+                                               Stepwise Selection: Step 4
+                      Variable PctUnemployed16_Over Entered: R-Square = 0.9259 and C(p) = -5.9440
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   4       22039  5509.86834    196.73    <.0001
+                         Error                  63  1764.43723    28.00694                    
+                         Corrected Total        67       23804                                
+
+                Variable              Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                --------------------  ------------------  --------------  ----------  --------  --------
+                Intercept                       53.92722         9.14974   972.89206     34.74    <.0001
+                incidenceRate                    0.15558         0.01865  1948.56119     69.57    <.0001
+                povertyPercent                   1.55774         0.21013  1539.20088     54.96    <.0001
+                PctUnemployed16_Over             1.04701         0.49823   123.68475      4.42    0.0396
+                PctBlack                         0.41856         0.11408   376.99332     13.46    0.0005
+
+                                       Bounds on condition number: 8.4621, 76.041
+
+
+                          All variables left in the model are significant at the 0.0500 level.
+
+
+                     No other variable met the 0.0500 significance level for entry into the model.
+
+
+                                                 Summary of Stepwise Selection                                                  
+
+    Step  Variable Entered      Variable Removed  Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+--------  --------------------  ----------------  --------------  ----------------  --------------  --------  --------  --------
+       1  povertyPercent                                       1            0.8342          0.8342   52.4065    332.18    <.0001
+       2  incidenceRate                                        2            0.0700          0.9043    5.2204     47.56    <.0001
+       3  PctBlack                                             3            0.0164          0.9207   -4.2950     13.23    0.0006
+       4  PctUnemployed16_Over                                 4            0.0052          0.9259   -5.9440      4.42    0.0396
+
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026    15
+
+                                                   The REG Procedure
+
+                                                Descriptive Statistics                                 
+
+                Variable                      Sum       Mean  Uncorrected SS    Variance  Std Deviation
+                --------------------  -----------  ---------  --------------  ----------  -------------
+                incidenceRate         30643.20000  450.63529  13893183.52000  1257.85187       35.46621
+                povertyPercent         2071.60000   30.46471     68478.32000    80.11396        8.95064
+                MedianAgeMale          2690.90000   39.57206    108403.63000    28.64443        5.35205
+                PercentMarried         3518.30000   51.73971    184493.97000    36.68900        6.05714
+                PctHS18_24             2424.30000   35.65147     91135.65000    70.23567        8.38067
+                PctHS25_Over           2363.50000   34.75735     84163.95000    30.07383        5.48396
+                PctBachDeg25_Over      1439.10000   21.16324     33429.19000    44.37579        6.66152
+                PctUnemployed16_Over    826.50000   12.15441     10999.77000    14.24103        3.77373
+                PctPrivateCoverage     4832.70000   71.06912    351012.17000   112.78276       10.61992
+                PctEmpPrivCoverage     3812.10000   56.06029    221605.51000   117.88153       10.85733
+                PctOtherRace            140.20000    2.06176       376.60000     1.30658        1.14306
+                PctMarriedHouseholds   3449.90000   50.73382    176646.23000    24.17332        4.91664
+                BirthRate               391.70000    5.76029      2394.65280     2.06486        1.43696
+                TARGET_deathRate      12798.40000  188.21176   2432613.36000   355.28225       18.84893
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                          Dependent Variable: TARGET_deathRate                                          
+
+                                         Number of Observations Read        68
+                                         Number of Observations Used        68
+
+                                               Stepwise Selection: Step 1
+                         Variable povertyPercent Entered: R-Square = 0.8342 and C(p) = 51.4220
+
+
+                                                 Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares    Square   F Value    Pr > F
+                          ---------------  --------  ----------  --------  --------  --------
+                          Model                   1       19858     19858    332.18    <.0001
+                          Error                  66  3945.60043  59.78182                    
+                          Corrected Total        67       23804                              
+
+                   Variable        Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                   --------------  ------------------  --------------  ----------  --------  --------
+                   Intercept                129.61460         3.34900       89546   1497.88    <.0001
+                   povertyPercent             1.92344         0.10553       19858    332.18    <.0001
+
+                                            Bounds on condition number: 1, 1
+
+
+                                               Stepwise Selection: Step 2
+                          Variable incidenceRate Entered: R-Square = 0.9043 and C(p) = 4.6519
+
+
+                                                 Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares    Square   F Value    Pr > F
+                          ---------------  --------  ----------  --------  --------  --------
+                          Model                   2       21525     10763    307.04    <.0001
+                          Error                  65  2278.43714  35.05288                    
+                          Corrected Total        67       23804                              
+
+                   Variable        Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                   --------------  ------------------  --------------  ----------  --------  --------
+                   Intercept                 65.02110         9.71088  1571.50139     44.83    <.0001
+                   incidenceRate              0.14094         0.02044  1667.16329     47.56    <.0001
+                   povertyPercent             1.95900         0.08098       20516    585.28    <.0001
+
+                                       Bounds on condition number: 1.0041, 4.0163
+
+
+                                               Stepwise Selection: Step 3
+                       Variable PctUnemployed16_Over Entered: R-Square = 0.9100 and C(p) = 2.6440
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   3       21662  7220.82668    215.81    <.0001
+                         Error                  64  2141.43055    33.45985                    
+                         Corrected Total        67       23804                                
+
+                Variable              Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                --------------------  ------------------  --------------  ----------  --------  --------
+                Intercept                       64.50870         9.49104  1545.72896     46.20    <.0001
+                incidenceRate                    0.14183         0.01997  1687.49036     50.43    <.0001
+                povertyPercent                   1.52319         0.22944  1474.63496     44.07    <.0001
+                PctUnemployed16_Over             1.10147         0.54433   137.00659      4.09    0.0472
+
+                                       Bounds on condition number: 8.4492, 53.697
+
+
+                          All variables left in the model are significant at the 0.0500 level.
+
+
+                     No other variable met the 0.0500 significance level for entry into the model.
+
+
+                                                 Summary of Stepwise Selection                                                  
+
+    Step  Variable Entered      Variable Removed  Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+--------  --------------------  ----------------  --------------  ----------------  --------------  --------  --------  --------
+       1  povertyPercent                                       1            0.8342          0.8342   51.4220    332.18    <.0001
+       2  incidenceRate                                        2            0.0700          0.9043    4.6519     47.56    <.0001
+       3  PctUnemployed16_Over                                 3            0.0058          0.9100    2.6440      4.09    0.0472
+
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026    16
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : residus
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                            0               .               .               .               .
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026    17
+
+PROC GPLOT Output
+Data: WORK.RESULTATS
+
+Variables: Selected, Geography, binnedInc, TARGET_deathRate, avgAnnCount, avgDeathsPerYear, incidenceRate, medIncome, popEst2015, povertyPercent, studyPerCap, MedianAge, MedianAgeMale, MedianAgeFemale, AvgHouseholdSize, PercentMarried, PctNoHS18_24, PctHS18_24, PctBachDeg18_24, PctHS25_Over, PctBachDeg25_Over, PctUnemployed16_Over, PctPrivateCoverage, PctEmpPrivCoverage, PctPublicCoverage, PctWhite, PctBlack, PctAsian, PctOtherRace, PctMarriedHouseholds, BirthRate, Region, CLE, Intercept, B_incidenceRate, B_povertyPercent, B_MedianAgeMale, B_PercentMarried, B_PctHS18_24, B_PctHS25_Over, B_PctBachDeg25_Over, B_PctUnemployed16_Over, B_PctPrivateCoverage, B_PctEmpPrivCoverage, B_PctOtherRace, B_PctMarriedHouseholds, B_BirthRate, Y_pred, residus
+
+  Selected   Geography   binnedInc  TARGET_deathRate  avgAnnCount  avgDeathsPerYear  incidenceRate   medIncome  popEst2015  povertyPercent  studyPerCap   MedianAge  MedianAgeMale  MedianAgeFemale  AvgHouseholdSize  PercentMarried  PctNoHS18_24  PctHS18_24  PctBachDeg18_24  PctHS25_Over  PctBachDeg25_Over  PctUnemployed16_Over  PctPrivateCoverage  PctEmpPrivCoverage  PctPublicCoverage    PctWhite    PctBlack    PctAsian  PctOtherRace  PctMarriedHouseholds   BirthRate      Region         CLE   Intercept  B_incidenceRate  B_povertyPercent  B_MedianAgeMale  B_PercentMarried  B_PctHS18_24  B_PctHS25_Over  B_PctBachDeg25_Over  B_PctUnemployed16_Over  B_PctPrivateCoverage  B_PctEmpPrivCoverage  B_PctOtherRace  B_PctMarriedHouseholds  B_BirthRate      Y_pred     residus
+----------  ----------  ----------  ----------------  -----------  ----------------  -------------  ----------  ----------  --------------  -----------  ----------  -------------  ---------------  ----------------  --------------  ------------  ----------  ---------------  ------------  -----------------  --------------------  ------------------  ------------------  -----------------  ----------  ----------  ----------  ------------  --------------------  ----------  ----------  ----------  ----------  ---------------  ----------------  ---------------  ----------------  ------------  --------------  -------------------  ----------------------  --------------------  --------------------  --------------  ----------------------  -----------  ----------  ----------
+         0  Test1 County, Ohio  (45201, 48021.6]             178.1         1058                66          416.8       54674       48104            30.6            0        41.2           39.2             43.2              3.04            42.2            23        40.4              8.8          42.6               23.1                  12.4                77.3                  63               36.7        79.1        11.1         0.6           1.3                  44.7        4.15        Ohio           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test4 County, North Carolin  (22640, 34218.1]             211.1          150               204          408.8       29682      132867            43.5            0        47.8           45.8             49.8              2.55              50          29.2        35.9              6.6            41               12.4                  17.2                58.7                42.9               40.5        76.7        11.6         1.8             5                  49.7        5.21  North Carolina           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test5 County, South Carolina  (40362.7, 42724.4]             193.3           21               175          433.9       44535       43746            33.1            0       41.05            8.5             12.5              2.47            52.1          22.8        36.1              5.7          43.2               22.3                  14.5                57.9                  45               34.2        90.2         5.3         2.9           1.6                  51.7        6.66  South Carolina           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test7 County, California  (34218.1, 37413.8]             212.2         1131               174          408.5       31335      184227            45.6            0        44.7           42.7             46.7              2.66              48          10.3        37.8              8.6          30.5               13.2                  22.2                  53                40.1               32.5        76.9        15.8         3.1           2.2                  51.2        5.72  California           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test8 County, Minnesota  (51046.4, 54545.6]             165.1           26               116          425.8       68754      174818            23.4        152.2        39.6           37.6             41.6              2.39            41.8          17.3        25.6              7.1          19.8               26.9                  10.9                75.8                61.5               32.2        73.2        16.6         1.1           1.3                  46.6        6.04   Minnesota           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test33 County, Utah  (22640, 34218.1]               214          745                49          470.3       24146       24649            46.1        121.2        49.8           47.8             51.8               2.5            51.9          13.3        26.9              3.5            41               10.8                    18                49.3                29.9               40.9          93         1.2         1.9           1.7                    46         5.3        Utah           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test36 County, Washington  (45201, 48021.6]             190.2          400                47          466.9       55939       58278            28.2            0        41.8           39.8             43.8              2.19            46.2          14.9        41.1              0.9          35.7               21.5                  12.2                71.2                55.7                 45          85         5.6         1.3           2.2                  53.3        8.44  Washington           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test39 County, Georgia  (22640, 34218.1]             208.9          394               252          486.4       28826      187285            44.5        222.9        41.2           39.2             43.2              2.82            54.1          23.6        36.5              2.1          38.7               12.2                  17.6                57.2                43.8               39.3        88.6         2.5         2.7           1.2                  41.8        6.09     Georgia           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test40 County, North Carolin  (37413.8, 40362.7]             226.1          528               169          478.2       37865       15994            40.4            0        40.5           38.5             42.5              2.44            48.8          19.6        42.6                9          35.3               18.4                  15.3                62.1                47.9               27.1        75.9        16.1         0.7           2.2                    47        4.67  North Carolina           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test47 County, New Hampshire  (54545.6, 61494.5]             176.2         1220               220          505.6       70353      176601              18            0        34.9           32.9             36.9              2.33            50.8          18.6        41.6             12.3          27.2               27.7                   8.2                86.6                69.8               39.2          89         6.2         0.2           0.4                  45.5        3.74  New Hampshire           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test51 County, Utah  (54545.6, 61494.5]             160.1          159               179          437.3       70335      105545            20.2            0        46.3           44.3             48.3              2.27            54.7          23.1        19.7             11.5            37               31.7                   7.1                89.4                75.9               24.8        90.6         2.5         3.1           0.2                  46.6        2.56        Utah           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test52 County, Maine  (40362.7, 42724.4]             205.3          715                73          448.1       43424      224548            39.2         70.6          42             40               44              2.69            39.8          11.9        42.3              3.6          26.1                 18                  16.6                61.4                46.8               37.5        79.5        10.5         3.6           0.7                  55.9        4.12       Maine           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test53 County, Kansas  (34218.1, 37413.8]             207.7          552                51          461.5       32345      109891            44.1            0        40.9           38.9             42.9              2.54            44.8          27.7        30.5              9.2            20               15.8                  22.6                55.2                40.2               37.7        88.7         1.5         1.9           2.2                  41.5        4.53      Kansas           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test55 County, Ohio  [61494.5, 125635]             169.8          543               167          411.4       76605       49406            21.4            0        44.2           42.2             46.2              2.63            49.1            29        28.5              7.3          31.9               28.4                     8                80.4                64.6               36.9        80.9        13.6         0.4           0.8                    46        7.96        Ohio           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test56 County, Texas  (42724.4, 45201]             192.2          830               281          436.5       50742       29299            30.7            0        39.7           37.7             41.7              2.89              53          17.7        44.4              3.3          35.7               20.5                  11.7                70.2                57.4                 35        89.3         1.9         2.9           7.3                    50        6.21       Texas           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test58 County, North Carolina  (51046.4, 54545.6]             173.8          685                21          474.1       69449      124750            18.4            0        32.6           30.6             34.6              2.65            61.4          15.6        38.5              3.2          39.8               26.8                   6.5                87.3                74.7               36.2        88.1         2.7         3.2           3.6                  55.1        2.85  North Carolina           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test66 County, North Dakota  (45201, 48021.6]               188         1608               235          437.8       55435       15827            31.4            0        39.3           37.3             41.3              2.74            45.4          25.8          13              8.4          29.9               19.4                   9.8                76.5                62.4               40.1        89.8         2.4         1.9           2.9                  46.3        4.11  North Dakota           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test68 County, Iowa  (22640, 34218.1]             217.3          883                40          411.5       24700        1598            45.3            0        45.4           43.4             47.4              2.39            47.9          31.3          40              7.6          29.9                7.3                  18.3                50.7                38.6               29.4        77.1        11.1         3.2           1.6                  54.5        5.25        Iowa           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test69 County, Utah  (40362.7, 42724.4]             185.4          971               262          377.4       45829       39827            34.1            0        45.1           43.1             47.1              2.63              59          25.8        31.4              7.8          35.8               16.1                  12.6                73.2                59.7               36.1          84         9.4         0.3           3.3                  57.5        6.59        Utah           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test70 County, Maine  (54545.6, 61494.5]               168          313               178          386.1       70760       60474              22           79        40.1           38.1             42.1              2.53            57.4          13.3        30.9              7.7          30.8               30.6                   9.9                85.9                  70               38.1        83.7          12         1.3           1.7                  59.5        3.95       Maine           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test72 County, Washington  (48021.6, 51046.4]             183.5          709               260          430.5       60908       84428            25.5            0        42.4           40.4             44.4              2.54            48.6          15.1        40.5              2.7            33                 26                   9.1                72.5                  56               27.6        87.7         4.3         1.6           3.3                  43.5         5.5  Washington           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test74 County, Texas  (48021.6, 51046.4]             174.4          441                36          415.5       63353      105530            25.6            0        42.3           40.3             44.3              2.65            37.8          22.8          31                8          36.5               17.8                   9.1                74.2                58.5                 31        90.1         0.4         0.2           2.1                    48        4.59       Texas           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test75 County, Georgia  (42724.4, 45201]             194.6         1001               140          469.8       49826      137812            28.8            0        35.8           33.8             37.8              3.12            52.3            18        31.6              4.3          17.6               14.3                  11.8                70.7                54.8               34.9        87.3         4.5         2.2           3.7                  62.2        5.78     Georgia           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test80 County, Minnesota  [61494.5, 125635]               170          985               314          413.1       79477      111228            14.4            0        47.6           45.6             49.6               2.4            59.9           6.8        42.5              1.6          25.6               30.4                   5.6                89.9                70.8               30.8        75.7        17.6         1.5           0.6                  51.6        3.34   Minnesota           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test81 County, Mississippi  (54545.6, 61494.5]             171.3          592               245          445.9       70235       45218            23.1            0        49.6           47.6             51.6              2.63            51.9          18.8          46              9.4            37               27.5                  10.2                72.1                59.5               33.7        87.6         5.7         2.1           3.3                  46.6        4.59  Mississippi           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test88 County, Maine  (40362.7, 42724.4]             201.7          323                94          453.1       44474      118558            36.4         33.2          38             36               40              2.49            48.8          14.3        28.6              6.7          32.4               17.3                  15.3                55.7                38.8               33.6        85.9         9.7         0.8           1.2                    51        6.77       Maine           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test91 County, Ohio  (34218.1, 37413.8]             210.4          826               300          444.5       31605       14096            40.7            0          39             37               41              2.57            55.2          19.6          36              2.9          33.7                 12                  16.7                  54                37.2                 34        90.3         1.4         0.4           0.5                  43.7        4.91        Ohio           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test94 County, North Carolina  (37413.8, 40362.7]             219.4          598               227          487.6       37364       11414            41.9            0        42.1           40.1             44.1              2.78            48.5          18.8        13.4             12.2          31.8               10.8                  19.2                61.3                44.3               25.4        84.9           7         0.6           1.4                  46.7         4.5  North Carolina           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+
+Selected: N=28, Min=0, Max=0, Mean=0.0000, Sum=0
+TARGET_deathRate: N=28, Min=160.1, Max=226.1, Mean=191.7179, Sum=5368.1
+avgAnnCount: N=28, Min=21, Max=1608, Mean=657.3929, Sum=18407
+avgDeathsPerYear: N=28, Min=21, Max=314, Mean=163.3929, Sum=4575
+incidenceRate: N=28, Min=377.4, Max=505.6, Mean=440.8179, Sum=12342.900000000001
+medIncome: N=28, Min=24146, Max=79477, Mean=50820.5357, Sum=1422975
+popEst2015: N=28, Min=1598, Max=224548, Mean=87000.6429, Sum=2436018
+povertyPercent: N=28, Min=14.4, Max=46.1, Mean=32.0214, Sum=896.5999999999999
+studyPerCap: N=28, Min=0, Max=222.9, Mean=24.2536, Sum=679.1
+MedianAge: N=28, Min=32.6, Max=49.8, Mean=41.9625, Sum=1174.9499999999998
+MedianAgeMale: N=28, Min=8.5, Max=47.8, Mean=38.8714, Sum=1088.3999999999999
+MedianAgeFemale: N=28, Min=12.5, Max=51.8, Mean=42.8714, Sum=1200.3999999999999
+AvgHouseholdSize: N=28, Min=2.19, Max=3.12, Mean=2.5904, Sum=72.52999999999999
+PercentMarried: N=28, Min=37.8, Max=61.4, Mean=50.0500, Sum=1401.3999999999999
+PctNoHS18_24: N=28, Min=6.8, Max=31.3, Mean=19.5714, Sum=548
+PctHS18_24: N=28, Min=13, Max=46, Mean=34.0464, Sum=953.3
+PctBachDeg18_24: N=28, Min=0.9, Max=12.3, Mean=6.5000, Sum=181.99999999999997
+PctHS25_Over: N=28, Min=17.6, Max=43.2, Mean=32.8393, Sum=919.4999999999999
+PctBachDeg25_Over: N=28, Min=7.3, Max=31.7, Mean=19.9714, Sum=559.1999999999999
+PctUnemployed16_Over: N=28, Min=5.6, Max=22.6, Mean=13.1643, Sum=368.6
+PctPrivateCoverage: N=28, Min=49.3, Max=89.9, Mean=68.9179, Sum=1929.7000000000003
+PctEmpPrivCoverage: N=28, Min=29.9, Max=75.9, Mean=53.9214, Sum=1509.8
+PctPublicCoverage: N=28, Min=24.8, Max=45, Mean=34.6571, Sum=970.4000000000001
+PctWhite: N=28, Min=73.2, Max=93, Mean=84.6000, Sum=2368.8
+PctBlack: N=28, Min=0.4, Max=17.6, Mean=7.5071, Sum=210.20000000000002
+PctAsian: N=28, Min=0.2, Max=3.6, Mean=1.6964, Sum=47.5
+PctOtherRace: N=28, Min=0.2, Max=7.3, Mean=2.1250, Sum=59.5
+PctMarriedHouseholds: N=28, Min=41.5, Max=62.2, Mean=49.4179, Sum=1383.7
+BirthRate: N=28, Min=2.56, Max=8.44, Mean=5.1475, Sum=144.13
+CLE: N=28, Min=1, Max=1, Mean=1.0000, Sum=28
+Intercept: N=28, Min=64.50869616729949, Max=64.50869616729949, Mean=64.5087, Sum=1806.243492684387
+B_incidenceRate: N=28, Min=0.14182609540394223, Max=0.14182609540394223, Mean=0.1418, Sum=3.971130671310381
+B_povertyPercent: N=28, Min=1.523190310996731, Max=1.523190310996731, Mean=1.5232, Sum=42.64932870790849
+B_PctUnemployed16_Over: N=28, Min=1.1014666735398735, Max=1.1014666735398735, Mean=1.1015, Sum=30.84106685911647
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026    18
+
+PROC GPLOT Output
+Data: WORK.RESULTATS
+
+Variables: Selected, Geography, binnedInc, TARGET_deathRate, avgAnnCount, avgDeathsPerYear, incidenceRate, medIncome, popEst2015, povertyPercent, studyPerCap, MedianAge, MedianAgeMale, MedianAgeFemale, AvgHouseholdSize, PercentMarried, PctNoHS18_24, PctHS18_24, PctBachDeg18_24, PctHS25_Over, PctBachDeg25_Over, PctUnemployed16_Over, PctPrivateCoverage, PctEmpPrivCoverage, PctPublicCoverage, PctWhite, PctBlack, PctAsian, PctOtherRace, PctMarriedHouseholds, BirthRate, Region, CLE, Intercept, B_incidenceRate, B_povertyPercent, B_MedianAgeMale, B_PercentMarried, B_PctHS18_24, B_PctHS25_Over, B_PctBachDeg25_Over, B_PctUnemployed16_Over, B_PctPrivateCoverage, B_PctEmpPrivCoverage, B_PctOtherRace, B_PctMarriedHouseholds, B_BirthRate, Y_pred, residus
+
+  Selected   Geography   binnedInc  TARGET_deathRate  avgAnnCount  avgDeathsPerYear  incidenceRate   medIncome  popEst2015  povertyPercent  studyPerCap   MedianAge  MedianAgeMale  MedianAgeFemale  AvgHouseholdSize  PercentMarried  PctNoHS18_24  PctHS18_24  PctBachDeg18_24  PctHS25_Over  PctBachDeg25_Over  PctUnemployed16_Over  PctPrivateCoverage  PctEmpPrivCoverage  PctPublicCoverage    PctWhite    PctBlack    PctAsian  PctOtherRace  PctMarriedHouseholds   BirthRate      Region         CLE   Intercept  B_incidenceRate  B_povertyPercent  B_MedianAgeMale  B_PercentMarried  B_PctHS18_24  B_PctHS25_Over  B_PctBachDeg25_Over  B_PctUnemployed16_Over  B_PctPrivateCoverage  B_PctEmpPrivCoverage  B_PctOtherRace  B_PctMarriedHouseholds  B_BirthRate      Y_pred     residus
+----------  ----------  ----------  ----------------  -----------  ----------------  -------------  ----------  ----------  --------------  -----------  ----------  -------------  ---------------  ----------------  --------------  ------------  ----------  ---------------  ------------  -----------------  --------------------  ------------------  ------------------  -----------------  ----------  ----------  ----------  ------------  --------------------  ----------  ----------  ----------  ----------  ---------------  ----------------  ---------------  ----------------  ------------  --------------  -------------------  ----------------------  --------------------  --------------------  --------------  ----------------------  -----------  ----------  ----------
+         0  Test1 County, Ohio  (45201, 48021.6]             178.1         1058                66          416.8       54674       48104            30.6            0        41.2           39.2             43.2              3.04            42.2            23        40.4              8.8          42.6               23.1                  12.4                77.3                  63               36.7        79.1        11.1         0.6           1.3                  44.7        4.15        Ohio           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test4 County, North Carolin  (22640, 34218.1]             211.1          150               204          408.8       29682      132867            43.5            0        47.8           45.8             49.8              2.55              50          29.2        35.9              6.6            41               12.4                  17.2                58.7                42.9               40.5        76.7        11.6         1.8             5                  49.7        5.21  North Carolina           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test5 County, South Carolina  (40362.7, 42724.4]             193.3           21               175          433.9       44535       43746            33.1            0       41.05            8.5             12.5              2.47            52.1          22.8        36.1              5.7          43.2               22.3                  14.5                57.9                  45               34.2        90.2         5.3         2.9           1.6                  51.7        6.66  South Carolina           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test7 County, California  (34218.1, 37413.8]             212.2         1131               174          408.5       31335      184227            45.6            0        44.7           42.7             46.7              2.66              48          10.3        37.8              8.6          30.5               13.2                  22.2                  53                40.1               32.5        76.9        15.8         3.1           2.2                  51.2        5.72  California           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test8 County, Minnesota  (51046.4, 54545.6]             165.1           26               116          425.8       68754      174818            23.4        152.2        39.6           37.6             41.6              2.39            41.8          17.3        25.6              7.1          19.8               26.9                  10.9                75.8                61.5               32.2        73.2        16.6         1.1           1.3                  46.6        6.04   Minnesota           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test33 County, Utah  (22640, 34218.1]               214          745                49          470.3       24146       24649            46.1        121.2        49.8           47.8             51.8               2.5            51.9          13.3        26.9              3.5            41               10.8                    18                49.3                29.9               40.9          93         1.2         1.9           1.7                    46         5.3        Utah           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test36 County, Washington  (45201, 48021.6]             190.2          400                47          466.9       55939       58278            28.2            0        41.8           39.8             43.8              2.19            46.2          14.9        41.1              0.9          35.7               21.5                  12.2                71.2                55.7                 45          85         5.6         1.3           2.2                  53.3        8.44  Washington           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test39 County, Georgia  (22640, 34218.1]             208.9          394               252          486.4       28826      187285            44.5        222.9        41.2           39.2             43.2              2.82            54.1          23.6        36.5              2.1          38.7               12.2                  17.6                57.2                43.8               39.3        88.6         2.5         2.7           1.2                  41.8        6.09     Georgia           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test40 County, North Carolin  (37413.8, 40362.7]             226.1          528               169          478.2       37865       15994            40.4            0        40.5           38.5             42.5              2.44            48.8          19.6        42.6                9          35.3               18.4                  15.3                62.1                47.9               27.1        75.9        16.1         0.7           2.2                    47        4.67  North Carolina           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test47 County, New Hampshire  (54545.6, 61494.5]             176.2         1220               220          505.6       70353      176601              18            0        34.9           32.9             36.9              2.33            50.8          18.6        41.6             12.3          27.2               27.7                   8.2                86.6                69.8               39.2          89         6.2         0.2           0.4                  45.5        3.74  New Hampshire           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test51 County, Utah  (54545.6, 61494.5]             160.1          159               179          437.3       70335      105545            20.2            0        46.3           44.3             48.3              2.27            54.7          23.1        19.7             11.5            37               31.7                   7.1                89.4                75.9               24.8        90.6         2.5         3.1           0.2                  46.6        2.56        Utah           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test52 County, Maine  (40362.7, 42724.4]             205.3          715                73          448.1       43424      224548            39.2         70.6          42             40               44              2.69            39.8          11.9        42.3              3.6          26.1                 18                  16.6                61.4                46.8               37.5        79.5        10.5         3.6           0.7                  55.9        4.12       Maine           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test53 County, Kansas  (34218.1, 37413.8]             207.7          552                51          461.5       32345      109891            44.1            0        40.9           38.9             42.9              2.54            44.8          27.7        30.5              9.2            20               15.8                  22.6                55.2                40.2               37.7        88.7         1.5         1.9           2.2                  41.5        4.53      Kansas           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test55 County, Ohio  [61494.5, 125635]             169.8          543               167          411.4       76605       49406            21.4            0        44.2           42.2             46.2              2.63            49.1            29        28.5              7.3          31.9               28.4                     8                80.4                64.6               36.9        80.9        13.6         0.4           0.8                    46        7.96        Ohio           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test56 County, Texas  (42724.4, 45201]             192.2          830               281          436.5       50742       29299            30.7            0        39.7           37.7             41.7              2.89              53          17.7        44.4              3.3          35.7               20.5                  11.7                70.2                57.4                 35        89.3         1.9         2.9           7.3                    50        6.21       Texas           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test58 County, North Carolina  (51046.4, 54545.6]             173.8          685                21          474.1       69449      124750            18.4            0        32.6           30.6             34.6              2.65            61.4          15.6        38.5              3.2          39.8               26.8                   6.5                87.3                74.7               36.2        88.1         2.7         3.2           3.6                  55.1        2.85  North Carolina           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test66 County, North Dakota  (45201, 48021.6]               188         1608               235          437.8       55435       15827            31.4            0        39.3           37.3             41.3              2.74            45.4          25.8          13              8.4          29.9               19.4                   9.8                76.5                62.4               40.1        89.8         2.4         1.9           2.9                  46.3        4.11  North Dakota           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test68 County, Iowa  (22640, 34218.1]             217.3          883                40          411.5       24700        1598            45.3            0        45.4           43.4             47.4              2.39            47.9          31.3          40              7.6          29.9                7.3                  18.3                50.7                38.6               29.4        77.1        11.1         3.2           1.6                  54.5        5.25        Iowa           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test69 County, Utah  (40362.7, 42724.4]             185.4          971               262          377.4       45829       39827            34.1            0        45.1           43.1             47.1              2.63              59          25.8        31.4              7.8          35.8               16.1                  12.6                73.2                59.7               36.1          84         9.4         0.3           3.3                  57.5        6.59        Utah           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test70 County, Maine  (54545.6, 61494.5]               168          313               178          386.1       70760       60474              22           79        40.1           38.1             42.1              2.53            57.4          13.3        30.9              7.7          30.8               30.6                   9.9                85.9                  70               38.1        83.7          12         1.3           1.7                  59.5        3.95       Maine           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test72 County, Washington  (48021.6, 51046.4]             183.5          709               260          430.5       60908       84428            25.5            0        42.4           40.4             44.4              2.54            48.6          15.1        40.5              2.7            33                 26                   9.1                72.5                  56               27.6        87.7         4.3         1.6           3.3                  43.5         5.5  Washington           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test74 County, Texas  (48021.6, 51046.4]             174.4          441                36          415.5       63353      105530            25.6            0        42.3           40.3             44.3              2.65            37.8          22.8          31                8          36.5               17.8                   9.1                74.2                58.5                 31        90.1         0.4         0.2           2.1                    48        4.59       Texas           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test75 County, Georgia  (42724.4, 45201]             194.6         1001               140          469.8       49826      137812            28.8            0        35.8           33.8             37.8              3.12            52.3            18        31.6              4.3          17.6               14.3                  11.8                70.7                54.8               34.9        87.3         4.5         2.2           3.7                  62.2        5.78     Georgia           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test80 County, Minnesota  [61494.5, 125635]               170          985               314          413.1       79477      111228            14.4            0        47.6           45.6             49.6               2.4            59.9           6.8        42.5              1.6          25.6               30.4                   5.6                89.9                70.8               30.8        75.7        17.6         1.5           0.6                  51.6        3.34   Minnesota           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test81 County, Mississippi  (54545.6, 61494.5]             171.3          592               245          445.9       70235       45218            23.1            0        49.6           47.6             51.6              2.63            51.9          18.8          46              9.4            37               27.5                  10.2                72.1                59.5               33.7        87.6         5.7         2.1           3.3                  46.6        4.59  Mississippi           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test88 County, Maine  (40362.7, 42724.4]             201.7          323                94          453.1       44474      118558            36.4         33.2          38             36               40              2.49            48.8          14.3        28.6              6.7          32.4               17.3                  15.3                55.7                38.8               33.6        85.9         9.7         0.8           1.2                    51        6.77       Maine           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test91 County, Ohio  (34218.1, 37413.8]             210.4          826               300          444.5       31605       14096            40.7            0          39             37               41              2.57            55.2          19.6          36              2.9          33.7                 12                  16.7                  54                37.2                 34        90.3         1.4         0.4           0.5                  43.7        4.91        Ohio           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+         0  Test94 County, North Carolina  (37413.8, 40362.7]             219.4          598               227          487.6       37364       11414            41.9            0        42.1           40.1             44.1              2.78            48.5          18.8        13.4             12.2          31.8               10.8                  19.2                61.3                44.3               25.4        84.9           7         0.6           1.4                  46.7         4.5  North Carolina           1  64.5086961673     0.1418260954       1.523190311                .                 .             .               .                    .            1.1014666735                     .                     .               .                       .            .           .           .
+
+Selected: N=28, Min=0, Max=0, Mean=0.0000, Sum=0
+TARGET_deathRate: N=28, Min=160.1, Max=226.1, Mean=191.7179, Sum=5368.1
+avgAnnCount: N=28, Min=21, Max=1608, Mean=657.3929, Sum=18407
+avgDeathsPerYear: N=28, Min=21, Max=314, Mean=163.3929, Sum=4575
+incidenceRate: N=28, Min=377.4, Max=505.6, Mean=440.8179, Sum=12342.900000000001
+medIncome: N=28, Min=24146, Max=79477, Mean=50820.5357, Sum=1422975
+popEst2015: N=28, Min=1598, Max=224548, Mean=87000.6429, Sum=2436018
+povertyPercent: N=28, Min=14.4, Max=46.1, Mean=32.0214, Sum=896.5999999999999
+studyPerCap: N=28, Min=0, Max=222.9, Mean=24.2536, Sum=679.1
+MedianAge: N=28, Min=32.6, Max=49.8, Mean=41.9625, Sum=1174.9499999999998
+MedianAgeMale: N=28, Min=8.5, Max=47.8, Mean=38.8714, Sum=1088.3999999999999
+MedianAgeFemale: N=28, Min=12.5, Max=51.8, Mean=42.8714, Sum=1200.3999999999999
+AvgHouseholdSize: N=28, Min=2.19, Max=3.12, Mean=2.5904, Sum=72.52999999999999
+PercentMarried: N=28, Min=37.8, Max=61.4, Mean=50.0500, Sum=1401.3999999999999
+PctNoHS18_24: N=28, Min=6.8, Max=31.3, Mean=19.5714, Sum=548
+PctHS18_24: N=28, Min=13, Max=46, Mean=34.0464, Sum=953.3
+PctBachDeg18_24: N=28, Min=0.9, Max=12.3, Mean=6.5000, Sum=181.99999999999997
+PctHS25_Over: N=28, Min=17.6, Max=43.2, Mean=32.8393, Sum=919.4999999999999
+PctBachDeg25_Over: N=28, Min=7.3, Max=31.7, Mean=19.9714, Sum=559.1999999999999
+PctUnemployed16_Over: N=28, Min=5.6, Max=22.6, Mean=13.1643, Sum=368.6
+PctPrivateCoverage: N=28, Min=49.3, Max=89.9, Mean=68.9179, Sum=1929.7000000000003
+PctEmpPrivCoverage: N=28, Min=29.9, Max=75.9, Mean=53.9214, Sum=1509.8
+PctPublicCoverage: N=28, Min=24.8, Max=45, Mean=34.6571, Sum=970.4000000000001
+PctWhite: N=28, Min=73.2, Max=93, Mean=84.6000, Sum=2368.8
+PctBlack: N=28, Min=0.4, Max=17.6, Mean=7.5071, Sum=210.20000000000002
+PctAsian: N=28, Min=0.2, Max=3.6, Mean=1.6964, Sum=47.5
+PctOtherRace: N=28, Min=0.2, Max=7.3, Mean=2.1250, Sum=59.5
+PctMarriedHouseholds: N=28, Min=41.5, Max=62.2, Mean=49.4179, Sum=1383.7
+BirthRate: N=28, Min=2.56, Max=8.44, Mean=5.1475, Sum=144.13
+CLE: N=28, Min=1, Max=1, Mean=1.0000, Sum=28
+Intercept: N=28, Min=64.50869616729949, Max=64.50869616729949, Mean=64.5087, Sum=1806.243492684387
+B_incidenceRate: N=28, Min=0.14182609540394223, Max=0.14182609540394223, Mean=0.1418, Sum=3.971130671310381
+B_povertyPercent: N=28, Min=1.523190310996731, Max=1.523190310996731, Mean=1.5232, Sum=42.64932870790849
+B_PctUnemployed16_Over: N=28, Min=1.1014666735398735, Max=1.1014666735398735, Mean=1.1015, Sum=30.84106685911647

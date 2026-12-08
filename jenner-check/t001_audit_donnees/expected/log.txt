@@ -1,0 +1,200 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* mock cancer_reg.csv stand-in: PROC IMPORT of the owner's CSV replaced by this data step */
+4          data CANCER_DATA;
+5            infile datalines dsd truncover;
+6            length Geography $40 binnedInc $20;
+7            input TARGET_deathRate avgAnnCount avgDeathsPerYear incidenceRate medIncome popEst2015 povertyPercent studyPerCap binnedInc :$40. MedianAge MedianAgeMale MedianAgeFemale Geography :$40. AvgHouseholdSize PercentMarried PctNoHS18_24 PctHS18_24 PctSomeCol18_24 PctBachDeg18_24 PctHS25_Over PctBachDeg25_Over PctEmployed16_Over PctUnemployed16_Over PctPrivateCoverage PctPrivateCoverageAlone PctEmpPrivCoverage PctPublicCoverage PctPublicCoverageAlone PctWhite PctBlack PctAsian PctOtherRace PctMarriedHouseholds BirthRate;
+8          datalines;
+105        ;
+106        run;
+NOTE: DATA WORK.CANCER_DATA
+
+NOTE: Processing inline DATALINES (96 lines)
+
+NOTE: The data set WORK.CANCER_DATA has 96 observations and 34 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+107
+108        /************************************************************************/
+109        /* Programme : Prédiction des taux de mortalité par région avec SAS     */
+110        /* Auteur    : Mengru CHEN, Chuyao LU, Sina MBAYE, Edimah SONGO         */
+111        /* Date      : 20/12/2021                                               */
+112        /************************************************************************/
+113
+114
+115        /********************************************************/
+116        /*          1-Import des données                                                                                    */
+117        /********************************************************/
+118
+119        * 3047 observations et 34 variables;
+120
+121
+122        /********************************************************/
+123        /*          2-Audit des données                                                                                      */
+124        /********************************************************/
+125
+126        /* Voir la structure générale des variables */
+127        PROC CONTENTS DATA = CANCER_DATA order = varnum; RUN;
+NOTE: PROC CONTENTS data=WORK.CANCER_DATA
+
+128        * La plupart des variables sont numériques
+129          sauf de binnedInc qui est un intervalle et geography;
+130
+131        /* Je vérifie l'absence de doublons */
+132        PROC SORT DATA = CANCER_DATA nodupkey out = temp dupout = doublons; By Geography; RUN;
+NOTE: PROC SORT data=WORK.CANCER_DATA
+
+NOTE: There were 96 observations read from the data set WORK.CANCER_DATA.
+NOTE: 0 observations with duplicate key values were deleted.
+NOTE: The data set WORK.TEMP has 96 observations and 34 variables.
+NOTE: PROC SORT statement used.
+133        * Aucun doublon : une ligne de résultat par lieu;
+134        * La clé primaire est Geography;
+135
+136        /* Créer une variable Region qui facilitera l'analyse par la suite */
+137        DATA CANCER_DATA2;
+138        	SET CANCER_DATA;
+139        	Region = substr(Geography,index(Geography,',')+2);
+140        RUN;
+NOTE: DATA WORK.CANCER_DATA2
+
+
+NOTE: There were 96 observations read from the data set WORK.CANCER_DATA.
+NOTE: The data set WORK.CANCER_DATA2 has 96 observations and 35 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+141
+142        /* Observation des variables qualitatives */
+143        PROC FREQ DATA = CANCER_DATA2 order = freq; TABLE binnedInc Region; RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+144        * Il y a des régions qui possèdent qu'un seul county : problème;
+145
+146        /* Correction de pb de nom de région */
+147        DATA CANCER_DATA3;
+148        SET CANCER_DATA2;
+149        	IF Region = "North Carolin" THEN Region = "North Carolina";
+150        	IF Region = "North Caroli"  THEN Region = "North Carolina";
+151        	IF Region = "South Carolin" THEN Region = "South Carolina";
+152        	IF Region = "South Caroli"  THEN Region = "South Carolina";
+153        	IF Region = ""				THEN Region = "Alaska";
+154        	IF Region = "Alask"			THEN Region = "Alaska";
+155        	IF Region = "Ala"			THEN Region = "Alaska";
+156        	IF Region = "Californi"		THEN Region = "California";
+157        	IF Region = "Minneso"		THEN Region = "Minnesota";
+158        	IF Region = "Mississip"		THEN Region = "Mississippi";
+159        	IF Region = "Pennsylvan"	THEN Region = "Pennsylvania";
+160        	IF Region = "New Hampshir"	THEN Region = "New Hampshire";
+161        	IF Region = "North Dakot"	THEN Region = "North Dakota";
+162        	IF Region = "Louisian"		THEN Region = "Louisiana";
+163        	IF Region = "Loui"			THEN Region = "Louisiana";
+164        	IF Region = "District of"	THEN DELETE;
+165        RUN;
+NOTE: DATA WORK.CANCER_DATA3
+
+
+NOTE: There were 96 observations read from the data set WORK.CANCER_DATA2.
+NOTE: The data set WORK.CANCER_DATA3 has 96 observations and 35 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+166
+167        PROC FREQ DATA = CANCER_DATA3 NLEVELS ORDER = freq ; TABLE Region; RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+168        * Il y a bien maintenant 50 états;
+169
+170        /* Observation des variables quantitatives */
+171        PROC MEANS DATA = CANCER_DATA3 N NMISS MIN Q1 MEDIAN MEAN Q3 MAX;
+172        VAR TARGET_deathRate avgAnnCount avgDeathsPerYear incidenceRate
+173            medIncome popEst2015 povertyPercent studyPerCap
+174            MedianAge MedianAgeMale MedianAgeFemale
+175            AvgHouseholdSize PercentMarried
+176            PctNoHS18_24 PctHS18_24 PctSomeCol18_24 PctBachDeg18_24 PctHS25_Over PctBachDeg25_Over
+177            PctEmployed16_Over PctUnemployed16_Over
+178            PctPrivateCoverage PctPrivateCoverageAlone PctEmpPrivCoverage PctPublicCoverage PctPublicCoverageAlone
+179            PctWhite PctBlack PctAsian PctOtherRace
+180            PctMarriedHouseholds BirthRate;
+181        RUN;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+182
+183        * Correction 1 :
+184          La variable PctSomeCol18_24 			contient trop de valeur manquante 75%
+185          -> à supprimer deplus peu intéressante car connait PctBachDeg18_24
+186          La variable PctEmployed16_Over		contient bcp de valeur manquante   5%
+187          -> à supprimer car PctUnemployed16_Over fournit des informations similaires |corr|>0.65
+188          La variable PctPrivateCoverageAlone	contient trop de valeur manquante 19%
+189          -> à supprimer car PctPrivateCoverage fournit des informations similaires   |corr|>0.93
+190          -> au passage on peut aussi supprimer PctPublicCoverageAlone                |corr|>0.89;
+191        PROC CORR DATA = CANCER_DATA3 NOMISS PEARSON; VAR PctEmployed16_Over PctUnemployed16_Over; RUN;
+NOTE: PROC CORR data=WORK.CANCER_DATA3
+
+192        PROC CORR DATA = CANCER_DATA3 NOMISS PEARSON;
+193        	VAR PctPrivateCoverage PctPrivateCoverageAlone PctEmpPrivCoverage
+194        	PctPublicCoverage PctPublicCoverageAlone ;
+195        RUN;
+NOTE: PROC CORR data=WORK.CANCER_DATA3
+
+196        DATA CANCER_DATA4 (DROP = PctSomeCol18_24 PctEmployed16_Over PctPrivateCoverageAlone PctPublicCoverageAlone);
+197        SET CANCER_DATA3; RUN;
+NOTE: DATA WORK.CANCER_DATA4
+
+
+NOTE: There were 96 observations read from the data set WORK.CANCER_DATA3.
+NOTE: The data set WORK.CANCER_DATA4 has 96 observations and 31 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+198
+199        * Correction 2 :
+200          Age médian max est supérieur à 100;
+201        DATA CANCER_DATA5;
+202        SET CANCER_DATA4;
+203        	IF MedianAge > 100 THEN MedianAge = MedianAge/10;
+204        RUN;
+NOTE: DATA WORK.CANCER_DATA5
+
+
+NOTE: There were 96 observations read from the data set WORK.CANCER_DATA4.
+NOTE: The data set WORK.CANCER_DATA5 has 96 observations and 31 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+205
+206        * Remarque : la variable studyPerCap contient beaucoup de 0;
+207        DATA CANCER_SPC0; SET CANCER_DATA4 (where=(studyPerCap=0)); RUN;
+NOTE: DATA WORK.CANCER_SPC0
+
+
+NOTE: There were 62 observations read from the data set WORK.CANCER_DATA4.
+      WHERE studyPerCap=0;
+NOTE: The data set WORK.CANCER_SPC0 has 62 observations and 31 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+208        PROC FREQ DATA = CANCER_SPC0; TABLE Region; RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+209        PROC FREQ DATA = CANCER_DATA5; TABLE Region; RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+210        PROC CORR DATA = CANCER_DATA5 NOMISS PEARSON; VAR studyPerCap povertyPercent medIncome; RUN;
+NOTE: PROC CORR data=WORK.CANCER_DATA5
+
+211        TITLE "Pauvreté vs nombre d’essais cliniques";
+212        PROC SGPLOT DATA = CANCER_DATA4;
+213        	SCATTER X = studyPerCap Y = povertyPercent;
+214        	XAXIS GRID;
+215        	YAXIS GRID;
+216        RUN;
+NOTE: PROC SGPLOT data=WORK.CANCER_DATA4
+
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+217        * On pensait que le lien était fort entre pauvreté/revenu et le nombre d'essaie clinique
+218          En comparant on voit que les régions qui font le moins de test clinique
+219          ne sont pas forcément les plus pauvres;

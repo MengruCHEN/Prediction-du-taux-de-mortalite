@@ -1,0 +1,379 @@
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.CANCER_DATA       Observations          96
+                          Member Type          DATA                   Variables             34
+                          Engine               PARQUET                Indexes               0
+                          Created              12/08/2026 15:52:30    Deleted Observations  0
+                          Last Modified        12/08/2026 15:52:30    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Filename           /tmp/work/r_ca51a71065dd485c97a87be153801b78/work/77df0189-303d-4bd7-9cc7-4155697e04b5/cancer_data.pa
+                   rquet
+Release Created    1.5.137
+Host Created       LINUX
+Inode Number       15534946
+Access Permission  rw-r--r--
+File Size (bytes)  32229
+
+
+                                               Variables in Creation Order
+
+                                       #    Variable                   Type    Len
+
+                                       1    Geography                  Char     40
+                                       2    binnedInc                  Char     20
+                                       3    TARGET_deathRate           Num       8
+                                       4    avgAnnCount                Num       8
+                                       5    avgDeathsPerYear           Num       8
+                                       6    incidenceRate              Num       8
+                                       7    medIncome                  Num       8
+                                       8    popEst2015                 Num       8
+                                       9    povertyPercent             Num       8
+                                      10    studyPerCap                Num       8
+                                      11    MedianAge                  Num       8
+                                      12    MedianAgeMale              Num       8
+                                      13    MedianAgeFemale            Num       8
+                                      14    AvgHouseholdSize           Num       8
+                                      15    PercentMarried             Num       8
+                                      16    PctNoHS18_24               Num       8
+                                      17    PctHS18_24                 Num       8
+                                      18    PctSomeCol18_24            Num       8
+                                      19    PctBachDeg18_24            Num       8
+                                      20    PctHS25_Over               Num       8
+                                      21    PctBachDeg25_Over          Num       8
+                                      22    PctEmployed16_Over         Num       8
+                                      23    PctUnemployed16_Over       Num       8
+                                      24    PctPrivateCoverage         Num       8
+                                      25    PctPrivateCoverageAlone    Num       8
+                                      26    PctEmpPrivCoverage         Num       8
+                                      27    PctPublicCoverage          Num       8
+                                      28    PctPublicCoverageAlone     Num       8
+                                      29    PctWhite                   Num       8
+                                      30    PctBlack                   Num       8
+                                      31    PctAsian                   Num       8
+                                      32    PctOtherRace               Num       8
+                                      33    PctMarriedHouseholds       Num       8
+                                      34    BirthRate                  Num       8
+
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                       Cumulative    Cumulative
+                        binnedInc             Frequency     Percent     Frequency      Percent
+                        -----------------------------------------------------------------------
+                        (54545.6, 61494.5]          15       15.63            15        15.63
+                        (37413.8, 40362.7]          13       13.54            28        29.17
+                        (40362.7, 42724.4]          13       13.54            41        42.71
+                        (42724.4, 45201]            11       11.46            52        54.17
+                        (22640, 34218.1]             8        8.33            60        62.50
+                        (45201, 48021.6]             8        8.33            68        70.83
+                        (48021.6, 51046.4]           8        8.33            76        79.17
+                        (34218.1, 37413.8]           7        7.29            83        86.46
+                        [61494.5, 125635]            7        7.29            90        93.75
+                        (51046.4, 54545.6]           6        6.25            96       100.00
+
+                                                                     Cumulative    Cumulative
+                          Region            Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Georgia                  6        6.25             6         6.25
+                          Ohio                     6        6.25            12        12.50
+                          South Carolina           6        6.25            18        18.75
+                          Texas                    6        6.25            24        25.00
+                          Washington               6        6.25            30        31.25
+                          Alaska                   5        5.21            35        36.46
+                          California               5        5.21            40        41.67
+                          Iowa                     5        5.21            45        46.88
+                          Kansas                   5        5.21            50        52.08
+                          Louisiana                5        5.21            55        57.29
+                          Maine                    5        5.21            60        62.50
+                          Minnesota                5        5.21            65        67.71
+                          Mississippi              5        5.21            70        72.92
+                          New Hampshire            5        5.21            75        78.13
+                          North Dakota             5        5.21            80        83.33
+                          Pennsylvania             5        5.21            85        88.54
+                          Utah                     5        5.21            90        93.75
+                          North Carolin            3        3.13            93        96.88
+                          North Carolina           3        3.13            96       100.00
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     3
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Region                       18
+
+
+                                                                     Cumulative    Cumulative
+                          Region            Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Georgia                  6        6.25             6         6.25
+                          North Carolina           6        6.25            12        12.50
+                          Ohio                     6        6.25            18        18.75
+                          South Carolina           6        6.25            24        25.00
+                          Texas                    6        6.25            30        31.25
+                          Washington               6        6.25            36        37.50
+                          Alaska                   5        5.21            41        42.71
+                          California               5        5.21            46        47.92
+                          Iowa                     5        5.21            51        53.13
+                          Kansas                   5        5.21            56        58.33
+                          Louisiana                5        5.21            61        63.54
+                          Maine                    5        5.21            66        68.75
+                          Minnesota                5        5.21            71        73.96
+                          Mississippi              5        5.21            76        79.17
+                          New Hampshire            5        5.21            81        84.38
+                          North Dakota             5        5.21            86        89.58
+                          Pennsylvania             5        5.21            91        94.79
+                          Utah                     5        5.21            96       100.00
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     4
+
+                                                  The MEANS Procedure
+
+   Variable                  N  N Miss        Minimum  Lower Quartile          Median            Mean  Upper Quartile
+   ------------------------------------------------------------------------------------------------------------------
+   TARGET_deathRate         96       0    148.1000000     173.1000000     192.5000000     189.2343750     202.0500000
+   avgAnnCount              96       0     21.0000000     393.0000000     641.5000000     655.4791667     905.5000000
+   avgDeathsPerYear         96       0     12.0000000     108.0000000     176.5000000     175.5208333     228.5000000
+   incidenceRate            96       0    354.1000000     424.3500000     448.3500000     447.7718750     467.4000000
+   medIncome                96       0  24146.0000000   39938.5000000   51421.5000000   52619.2604167   69101.5000000
+   popEst2015               96       0   1598.0000000   50166.0000000  100338.5000000  106091.4270833  147313.0000000
+   povertyPercent           96       0     12.1000000      23.0000000      31.6500000      30.9187500      38.3500000
+   studyPerCap              96       0      0.0000000       0.0000000       0.0000000      52.5500000      74.8000000
+   MedianAge                96       0     28.6000000      38.9000000      41.7000000      45.5343750      45.0500000
+   MedianAgeMale            96       0      8.5000000      36.6000000      39.6000000      39.3677083      43.0000000
+   MedianAgeFemale          96       0     12.5000000      40.6000000      43.6000000      43.3677083      47.0000000
+   AvgHouseholdSize         96       0      1.9000000       2.3950000       2.5250000       2.5307292       2.6500000
+   PercentMarried           96       0     37.0000000      47.5000000      51.4500000      51.2468750      55.7000000
+   PctNoHS18_24             96       0      1.0000000      14.3000000      18.1500000      17.9875000      22.9000000
+   PctHS18_24               96       0     13.0000000      29.5000000      34.9000000      35.1833333      41.5500000
+   PctSomeCol18_24          32      64     23.9000000      30.2500000      40.4000000      39.7562500      49.1500000
+   PctBachDeg18_24          96       0      0.2000000       3.7000000       6.5000000       6.1750000       8.1500000
+   PctHS25_Over             96       0     17.6000000      30.4000000      34.7000000      34.1979167      37.4000000
+   PctBachDeg25_Over        96       0      6.6000000      15.4500000      20.8500000      20.8156250      26.2000000
+   PctEmployed16_Over       92       4     25.0000000      37.8000000      44.0000000      44.5760870      52.4000000
+   PctUnemployed16_Over     96       0      5.4000000       9.1500000      12.4000000      12.4489583      15.4500000
+   PctPrivateCoverage       96       0     49.3000000      61.3500000      70.2000000      70.4416667      79.8500000
+   PctPrivateCoverageAlone  73      23     43.7000000      56.7000000      65.8000000      65.6534247      74.1000000
+   PctEmpPrivCoverage       96       0     29.9000000      46.2500000      54.9500000      55.4364583      64.4000000
+   PctPublicCoverage        96       0     21.6000000      32.5500000      36.0500000      35.7229167      39.2500000
+   PctPublicCoverageAlone   96       0      5.6000000      11.7500000      14.8000000      14.9020833      17.1500000
+   PctWhite                 96       0     61.4000000      77.1500000      82.8500000      82.8697917      88.1500000
+   PctBlack                 96       0      0.4000000       4.5000000       9.1000000       8.9500000      12.3000000
+   PctAsian                 96       0      0.0000000       0.5500000       1.5000000       1.5625000       2.4500000
+   PctOtherRace             96       0      0.0000000       1.1500000       2.0000000       2.0802083       2.9000000
+   PctMarriedHouseholds     96       0     39.7000000      46.6000000      50.4500000      50.3500000      53.8000000
+   BirthRate                96       0      1.8500000       4.5300000       5.5650000       5.5815625       6.5600000
+   ------------------------------------------------------------------------------------------------------------------
+
+                                        Variable                        Maximum
+                                        ---------------------------------------
+                                        TARGET_deathRate            226.1000000
+                                        avgAnnCount                1608.0000000
+                                        avgDeathsPerYear            430.0000000
+                                        incidenceRate               539.4000000
+                                        medIncome                 79710.0000000
+                                        popEst2015               342993.0000000
+                                        povertyPercent               46.7000000
+                                        studyPerCap                 295.2000000
+                                        MedianAge                   410.5000000
+                                        MedianAgeMale                54.0000000
+                                        MedianAgeFemale              58.0000000
+                                        AvgHouseholdSize              3.1200000
+                                        PercentMarried               66.3000000
+                                        PctNoHS18_24                 31.3000000
+                                        PctHS18_24                   53.4000000
+                                        PctSomeCol18_24              56.2000000
+                                        PctBachDeg18_24              13.5000000
+                                        PctHS25_Over                 48.7000000
+                                        PctBachDeg25_Over            38.1000000
+                                        PctEmployed16_Over           60.8000000
+                                        PctUnemployed16_Over         22.6000000
+                                        PctPrivateCoverage           90.0000000
+                                        PctPrivateCoverageAlone      85.6000000
+                                        PctEmpPrivCoverage           77.7000000
+                                        PctPublicCoverage            48.2000000
+                                        PctPublicCoverageAlone       27.1000000
+                                        PctWhite                     95.0000000
+                                        PctBlack                     32.5000000
+                                        PctAsian                      3.7000000
+                                        PctOtherRace                  7.3000000
+                                        PctMarriedHouseholds         63.2000000
+                                        BirthRate                     8.8300000
+                                        ---------------------------------------
+
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     5
+
+                                                   The CORR Procedure
+
+                                 2  Variables:  PctEmployed16_Over PctUnemployed16_Over
+
+
+                                                   Simple Statistics
+
+               Variable                     N        Mean     Std Dev         Sum     Minimum     Maximum
+
+               PctEmployed16_Over          92    44.57609     8.88620        4101    25.00000    60.80000
+               PctUnemployed16_Over        92    12.47283     4.12729        1148     5.40000    22.60000
+
+
+                                        Pearson Correlation Coefficients, N = 92
+                                              Prob > |r| under H0: Rho=0
+
+                                                   PctEmployed16_Over  PctUnemployed16_Over
+
+                             PctEmployed16_Over               1.00000              -0.95276
+                                                                                     <.0001
+
+                             PctUnemployed16_Over            -0.95276               1.00000
+                                                               <.0001
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     6
+
+                                                   The CORR Procedure
+
+ 5  Variables:  PctPrivateCoverage PctPrivateCoverageAlone PctEmpPrivCoverage PctPublicCoverage PctPublicCoverageAlone
+
+
+                                                   Simple Statistics
+
+             Variable                        N        Mean     Std Dev         Sum     Minimum     Maximum
+
+             PctPrivateCoverage             73    70.79726    11.28495        5168    49.30000    89.90000
+             PctPrivateCoverageAlone        73    65.65342    11.27819        4793    43.70000    85.60000
+             PctEmpPrivCoverage             73    55.82466    11.53089        4075    29.90000    77.70000
+             PctPublicCoverage              73    35.39589     5.81054        2584    21.60000    47.00000
+             PctPublicCoverageAlone         73    14.33288     4.14689        1046     5.60000    25.50000
+
+
+                                       Pearson Correlation Coefficients, N = 73
+                                              Prob > |r| under H0: Rho=0
+
+                               PctPrivateCoverage  PctPrivateCoverageAlone  PctEmpPrivCoverage  PctPublicCoverage
+
+      PctPrivateCoverage                  1.00000                  0.99557             0.98646            0.00698
+                                                                    <.0001              <.0001             0.9533
+
+      PctPrivateCoverageAlone             0.99557                  1.00000             0.98120            0.02820
+                                           <.0001                                       <.0001             0.8128
+
+      PctEmpPrivCoverage                  0.98646                  0.98120             1.00000            0.01399
+                                           <.0001                   <.0001                                 0.9065
+
+      PctPublicCoverage                   0.00698                  0.02820             0.01399            1.00000
+                                           0.9533                   0.8128              0.9065
+
+      PctPublicCoverageAlone             -0.07693                 -0.07208            -0.08320            0.08245
+                                           0.5177                   0.5445              0.4840             0.4880
+
+
+                                                             PctPublicCoverageAlone
+
+                                    PctPrivateCoverage                     -0.07693
+                                                                             0.5177
+
+                                    PctPrivateCoverageAlone                -0.07208
+                                                                             0.5445
+
+                                    PctEmpPrivCoverage                     -0.08320
+                                                                             0.4840
+
+                                    PctPublicCoverage                       0.08245
+                                                                             0.4880
+
+                                    PctPublicCoverageAlone                  1.00000
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     7
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                          Region            Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Alaska                   3        4.84             3         4.84
+                          California               3        4.84             6         9.68
+                          Georgia                  4        6.45            10        16.13
+                          Iowa                     3        4.84            13        20.97
+                          Kansas                   5        8.06            18        29.03
+                          Louisiana                3        4.84            21        33.87
+                          Maine                    1        1.61            22        35.48
+                          Minnesota                3        4.84            25        40.32
+                          Mississippi              4        6.45            29        46.77
+                          New Hampshire            2        3.23            31        50.00
+                          North Carolina           4        6.45            35        56.45
+                          North Dakota             4        6.45            39        62.90
+                          Ohio                     5        8.06            44        70.97
+                          Pennsylvania             1        1.61            45        72.58
+                          South Carolina           5        8.06            50        80.65
+                          Texas                    5        8.06            55        88.71
+                          Utah                     3        4.84            58        93.55
+                          Washington               4        6.45            62       100.00
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     8
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                          Region            Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Alaska                   5        5.21             5         5.21
+                          California               5        5.21            10        10.42
+                          Georgia                  6        6.25            16        16.67
+                          Iowa                     5        5.21            21        21.88
+                          Kansas                   5        5.21            26        27.08
+                          Louisiana                5        5.21            31        32.29
+                          Maine                    5        5.21            36        37.50
+                          Minnesota                5        5.21            41        42.71
+                          Mississippi              5        5.21            46        47.92
+                          New Hampshire            5        5.21            51        53.13
+                          North Carolina           6        6.25            57        59.38
+                          North Dakota             5        5.21            62        64.58
+                          Ohio                     6        6.25            68        70.83
+                          Pennsylvania             5        5.21            73        76.04
+                          South Carolina           6        6.25            79        82.29
+                          Texas                    6        6.25            85        88.54
+                          Utah                     5        5.21            90        93.75
+                          Washington               6        6.25            96       100.00
+
+                                                   The Jenner System               15:52 Tuesday, December 8, 2026     9
+
+                                                   The CORR Procedure
+
+                                  3  Variables:  studyPerCap povertyPercent medIncome
+
+
+                                                   Simple Statistics
+
+                Variable               N         Mean      Std Dev         Sum      Minimum      Maximum
+
+                studyPerCap           96     52.55000     91.27558        5045      0.00000    295.20000
+                povertyPercent        96     30.91875      9.19939        2968     12.10000     46.70000
+                medIncome             96  52619.26042  15936.15807     5051449  24146.00000  79710.00000
+
+
+                                        Pearson Correlation Coefficients, N = 96
+                                              Prob > |r| under H0: Rho=0
+
+                                                studyPerCap  povertyPercent     medIncome
+
+                               studyPerCap          1.00000         0.04822      -0.03073
+                                                                     0.6408        0.7663
+
+                               povertyPercent       0.04822         1.00000      -0.95615
+                                                     0.6408                        <.0001
+
+                               medIncome           -0.03073        -0.95615       1.00000
+                                                     0.7663          <.0001
