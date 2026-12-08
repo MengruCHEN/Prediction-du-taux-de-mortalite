@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_audit_donnees",
+  "source_file": "Code SAS.sas",
+  "source_blob_sha": "1210ed75d6220848113a352aa2438c8edc0f91f1",
+  "source_commit": "4e34e59b389533de2e59cafe1949147e2737ca47",
+  "notes": "Sections 1-2 of Code SAS.sas (audit, region-name cleanup, FREQ/MEANS/CORR, first SGPLOT). PROC IMPORT of the unshipped cancer_reg.csv replaced by a 96-row mock data step in autoexec.sas; analysis code unchanged."
+}

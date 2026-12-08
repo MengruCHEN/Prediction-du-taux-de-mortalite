@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-12-08T15:52:45.822662Z",
+  "_captured_run_id": "r_4b8feee9385643fea5927bf9ebed7c85",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: The data set WORK.RESULTATS has 28 observations and 49 variables.",
+    "NOTE: The data set WORK.CANCER_DATA2 has 96 observations and 35 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The variable SELECTIONPROB in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable SAMPLINGWEIGHT in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}

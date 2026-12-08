@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_modelisation_regression",
+  "source_file": "Code SAS.sas",
+  "source_blob_sha": "1210ed75d6220848113a352aa2438c8edc0f91f1",
+  "source_commit": "4e34e59b389533de2e59cafe1949147e2737ca47",
+  "notes": "Data preparation, SURVEYSELECT 70/30 split, ANOVA, CORR, stepwise PROC REG, hold-out validation and GPLOT from Code SAS.sas (the per-variable SGPLOT charts are not included). cancer_reg.csv replaced by a 96-row mock data step in autoexec.sas; analysis code unchanged."
+}
